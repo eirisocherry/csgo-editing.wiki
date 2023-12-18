@@ -26,18 +26,20 @@ the last bind is located in _infoediting.cfg, it allows to activate `fe` cfg men
 5. Aliases to execute other cfgs (pov [_infopov.cfg], sky [_sky.cfg], animate [_infoanimate.cfg], calcs [_calcs.cfg], models [_infomodels.cfg], misc [_infomisc.cfg])
 
 ### _infoediting.cfg
-Portable in-game wiki for my cfgs (you can activate this cfg by typing `fe`)
+Portable in-game wiki for my configs. You can activate this cfg by typing `fe`.
 
 ### _streams.cfg
-All the layers (audio and camera layers as well) are here, each layer has its own code (you can activate this cfg by typing `streams`)  
-If you wanna view/adjust the code of a layer, simply press ctrl + f, type in a layer name (1abnormal, for example) and here you go
-feel free to adjust the settings (i don't recommend doing this if you have no idea how it works)  
+All the layers (audio and camera layers as well) are stored here, each of them has its own code. You can activate this cfg by typing `streams`. 
+If you wanna view/adjust the code of a layer, simply press "ctrl + f", type in a layer name (1abnormal, for example) and here you go
+feel free to adjust the settings (please, make a copy of this config before making any changes to it, so you can always backup if something went wrong)  
 
 ### _ffmpeg.cfg
-Includes my own ffmpeg presets that allows you to record csgo demos straight up to .mp4, .mov or .avi (you can activate this cfg by typing `ffmpeg`, it will echo a ton of useful information about these presets)
+Includes my own ffmpeg presets that allows you to record csgo demos straight up to ".mp4", ".mov" or ".avi".  
+You can activate this cfg by typing `ffmpeg`, it will echo a ton of useful information about these presets).
 
-### _infopov.cfg //echoes an information about pov cfg (you can activate this cfg by typing `pov`)
-All the pov binds and aliases are in _editing.cfg
+### _infopov.cfg
+Echoes an information about pov cfg. You can activate this cfg by typing `pov`.  
+All the pov binds and aliases stored in _editing.cfg
 
 ### _sky.cfg
 Sky config. You can activate this config by typing `sky`.
