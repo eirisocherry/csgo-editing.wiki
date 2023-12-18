@@ -1,3 +1,5 @@
+# Video tutorial: https://youtu.be/PtdO_I-fBRo
+
 How to properly install MIGI (02:47-03:37): https://youtu.be/gs2vUx8G0-U  
 How to properly launch CSGO with MIGI (02:46-03:38): https://youtu.be/PtdO_I-fBRo
  
