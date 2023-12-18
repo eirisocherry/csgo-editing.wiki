@@ -22,7 +22,7 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm  
 
 ### My configs (updated 12 july 2023)
-Configs description: https://github.com/eirisocherry/csgo-editing/wiki/How-my-csgo-configs-work%3F  
+Configs description: https://github.com/eirisocherry/csgo-editing/wiki/Configs-description
 Changelog: https://pastebin.com/awwD53Yi  
 Configs: https://drive.google.com/file/d/1ftU4wQc_GGXSL7tyZyAfajf-FzLVRwyM/view?usp=sharing  
 
