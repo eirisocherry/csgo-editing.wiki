@@ -1,4 +1,4 @@
-### Before you start  
+# Before you start  
 How to record cines and povs: https://www.youtube.com/watch?v=nyrF_EJuEvU  
 Perfect tracking using HLAE: https://www.youtube.com/watch?v=78Y_Y-i5h2c  
 UtVideo codec (allows you to import ut codec .avi to editing software): https://www.videohelp.com/software/Ut-Video-Codec-Suite
