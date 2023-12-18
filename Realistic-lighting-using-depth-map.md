@@ -22,3 +22,5 @@ EFX Z Depth Tools: https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJas
 ### Free "Illusory Wishes" project (Install UtVideo codec first)  
 Project: https://drive.google.com/file/d/1vyDwkiRPp23SlegdU3pVSJWFBKReRZhI/view?usp=sharing  
 Preview: https://www.youtube.com/watch?v=OF8pQQV_YBg  
+
+![Illusory Wishes 0-7 screenshot](https://github.com/eirisocherry/csgo-editing/assets/115040224/c4628136-6a6e-4bf4-befa-bcc947eb2ee6)
