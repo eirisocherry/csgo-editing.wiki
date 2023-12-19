@@ -4,7 +4,7 @@
 Perfect tracking using HLAE: https://www.youtube.com/watch?v=78Y_Y-i5h2c  
 UtVideo codec (allows you to import ut codec .avi to editing software): https://www.videohelp.com/software/Ut-Video-Codec-Suite
 
-> [!WARNING]
+> [!IMPORTANT]
 >(12 july 2023) Don't check `black is near` if near color on your depth map is white.
 #
 ### Realistic lighting (thanks Vanity for sharing the plugin: https://www.youtube.com/@VanityFlares)  
