@@ -9,8 +9,8 @@
 > So, I recommend you to download the archive below, it has all the required files which work just perfectly with CSGO  
 > All files you need in one archive (pass `12345`): https://drive.google.com/file/d/1nA4lEuFcA7smM1UyZdhSthHV3XDdhNfA/view?usp=sharing
 #
-### My configs
-Configs (updated 19 dec 2023): https://drive.google.com/file/d/1kYsbfVH-RP3aWG2D1w6hhHMOxDsdu7iC/view?usp=sharing
+### My configs (updated 19 dec 2023)
+Configs: https://drive.google.com/file/d/1kYsbfVH-RP3aWG2D1w6hhHMOxDsdu7iC/view?usp=sharing
 ### MIGI
 MIGI: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/0_Installation/  
 cefpython3.zip: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/2_Troubleshooting/  
