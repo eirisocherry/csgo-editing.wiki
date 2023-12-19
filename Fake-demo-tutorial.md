@@ -91,18 +91,18 @@ Damage Mod: https://forums.alliedmods.net/showthread.php?p=2370722
 > To return everything back use a backup you made or just verify your local files.
 
 ### ESP: https://forums.alliedmods.net/showthread.php?p=2476344
-To toggle esp type in "sm_giveesp <nickname/userid> <0/1>"   
-status              //get userids, nicknames etc...  
-sm_giveesp rikki 1  //enables esp for the player with "rikki" nickname  
-sm_giveesp #15 1    //enables esp for the player who has "#15" userid
+To toggle esp type in `sm_giveesp <nickname/userid> <0/1>`   
+`status` //get userids, nicknames etc...  
+`sm_giveesp rikki 1` //enables esp for the player with "rikki" nickname  
+`sm_giveesp #15 1` //enables esp for the player who has "#15" userid
 
 ### CheckpointSaver: https://forums.alliedmods.net/showthread.php?p=1083105
 Chat commands:  
-!cpsave 			//save current position as a teleporting target  
-!cptele 			//teleport back to saved position  
+!cpsave //save current position as a teleporting target  
+!cptele //teleport back to saved position  
 To disable "start help screen":  
 \Counter-Strike Global Offensive\migi\csgo\cfg\sourcemod\sm_cpsaver.cfg  
-Open this config and set sm_cpsaver_display_help to "0"  
+Open this config and set "sm_cpsaver_display_help" to "0"  
 
 #
 
