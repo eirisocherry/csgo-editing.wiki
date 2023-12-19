@@ -1,3 +1,5 @@
+# Video tutorial: https://youtu.be/nyrF_EJuEvU
+
 > [!NOTE]
 > How to launch CSGO now that CS2 is out (00:17-01:01): https://youtu.be/PtdO_I-fBRo
 #
