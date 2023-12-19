@@ -1,4 +1,4 @@
-Tutorials  
+# [Tutorials](https://github.com/eirisocherry/csgo-editing/wiki)
 * [How to download CSGO?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-download-CSGO,-launch-MIGI-and-find-CSGO-workshop-after-CS2-release%3F)
 * [How to record CSGO?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F)
 * [Fake demo tutorial](https://github.com/eirisocherry/csgo-editing/wiki/Fake-demo-tutorial)
