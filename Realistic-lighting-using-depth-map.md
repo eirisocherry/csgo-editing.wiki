@@ -9,7 +9,7 @@ UtVideo codec (allows you to import ut codec .avi to editing software): https://
 #
 ### Realistic lighting (thanks Vanity for sharing the plugin: https://www.youtube.com/@VanityFlares)  
 Simplelight plugin (made by Fad): https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view?usp=share_link  
-Fad's discord: fadaaszhi
+Fad's discord: `fadaaszhi`
 
 ### Expression
 ```
