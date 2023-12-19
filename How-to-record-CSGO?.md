@@ -21,10 +21,10 @@ FFMPEG (for video recording in hlae): https://ffmpeg.org/download.html
 Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/  
 K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm  
 
-### My configs (updated 12 july 2023)
+### My configs (updated 19 dec 2023)
 Configs description: https://github.com/eirisocherry/csgo-editing/wiki/Configs-description  
 Changelog: https://github.com/eirisocherry/csgo-editing/wiki/CSGO-configs-%23changelog  
-Configs: https://drive.google.com/file/d/1ftU4wQc_GGXSL7tyZyAfajf-FzLVRwyM/view?usp=sharing  
+Configs: https://drive.google.com/file/d/1dvfcEpaYCX3xHuTC1DKRAec4AXiDh02D/view?usp=sharing
 
 ### SFX
 Lanner (RU): https://www.youtube.com/watch?v=3tlNbpHBch4  
