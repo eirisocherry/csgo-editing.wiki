@@ -15,7 +15,7 @@ HLAE wiki: https://github.com/advancedfx/advancedfx/wiki
 HLAE Support server: https://discord.com/invite/NGp8qhN  
 
 ### HLAE settings
-Launch options: -insecure -console -language english +exec _core  
+Launch options: `-insecure -console -language english +exec _core`
 Recommended resolution: 1920x816 (resolution sides must have even numbers or you will have problems with recording)  
 
 ### Other programs
