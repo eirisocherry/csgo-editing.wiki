@@ -52,10 +52,10 @@ Gloves: https://forums.alliedmods.net/showthread.php?t=299977
 > \Counter-Strike Global Offensive\migi\csgo\addons\sourcemod\configs\core.cfg  
 > Scroll down and make sure that "FollowCSGOServerGuidelines" set to "no", otherwise skins won't work
 
-### Some info
-If you can't find the name of a specific skin, then try: https://wiki.cs.money/  
-If new case has been released and you wanna try out the new skins, check if those plugins got a new version and simply repeat the installing process.  
-Ofc new plugin releases will be delayed, don't expect the developer to update them right after the csgo update.
+> [!TIP]
+> If you can't find the name of a specific skin, then try: https://wiki.cs.money/  
+> If new case has been released and you wanna try out the new skins, check if those plugins got a new version and simply repeat the installing process.  
+> Ofc new plugin releases will be delayed, don't expect the developer to update them right after the csgo update.
 #
 ### Custom player models on custom maps without plugins (.kv)
 Player models: https://developer.valvesoftware.com/wiki/Choosing_Player_Models
