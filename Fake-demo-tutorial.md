@@ -48,7 +48,7 @@ Weapons & Knives: https://forums.alliedmods.net/showthread.php?t=298770
 PTAH (required for weapons & knives): https://ptah.zizt.ru/  
 Gloves: https://forums.alliedmods.net/showthread.php?t=299977  
 
-> [!Warning]
+> [!IMPORTANT]
 > \Counter-Strike Global Offensive\migi\csgo\addons\sourcemod\configs\core.cfg  
 > Scroll down and make sure that "FollowCSGOServerGuidelines" set to "no", otherwise skins won't work
 
