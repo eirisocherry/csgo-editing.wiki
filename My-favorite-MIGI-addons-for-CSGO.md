@@ -13,6 +13,7 @@ I modified some of them a bit.
 
 ### Particles
 Better particles: https://gamebanana.com/mods/421226  
+Better particles (no smoke): modified version of the addon above (you can find it in my archive)
 
 ### Player models
 HD player models: https://gamebanana.com/mods/171513  
