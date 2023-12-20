@@ -6,7 +6,7 @@ cefpython3.zip: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/2_Troubleshooting
 Steam (csgo legacy) launch options: `-insecure -tickrate 128 +exec _core -language english -console -game migi/csgo`
 
 ### Addons
-All addons in one archive: https://drive.google.com/file/d/1XxiA-HrcpxvCB78QkqTLhlpxOFIoPIVw/view?usp=sharing
+All addons in one archive: https://drive.google.com/file/d/1XxiA-HrcpxvCB78QkqTLhlpxOFIoPIVw/view?usp=sharing  
 I modified some of them a bit.  
 
 ## Source
