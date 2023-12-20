@@ -27,11 +27,8 @@ HD weapons: https://gamebanana.com/mods/171513
 Butterfly fix: ZooL's Discord  
 Galil fix: ZooL's Discord  
 Chainsaw (`give weapon_chainsaw`): https://gamer-lab.com/eng/mdl_source/Chainsaw  
-Stinger (`give weapon_stinger`): https://gamer-lab.com/eng/mdl_source/USMC_Stinger  
 Minigun (`give weapon_m134`): https://gamer-lab.com/eng/mdl_source/Minigun_M134  
 Throwable C4 (he grenade replacement): https://gamer-lab.com/eng/mdl_source/THROWABLE_C4  
-> [!Warning]
-> Chainsaw and stinger are incompatible. You can pick only one.
 
 ### Sourcemod (bot navigation, skin changer and more)
 Watch my fake demo tutorial: https://youtu.be/gs2vUx8G0-U 
