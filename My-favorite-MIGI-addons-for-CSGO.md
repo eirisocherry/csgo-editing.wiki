@@ -9,7 +9,7 @@ Steam (csgo legacy) launch options: `-insecure -tickrate 128 +exec _core -langua
 All addons in one archive: https://drive.google.com/file/d/1XxiA-HrcpxvCB78QkqTLhlpxOFIoPIVw/view?usp=sharing  
 I modified some of them a bit.  
 
-## Source
+## Source links
 
 ### Particles
 Better particles: https://gamebanana.com/mods/421226  
