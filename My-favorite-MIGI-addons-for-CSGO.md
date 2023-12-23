@@ -35,3 +35,4 @@ Throwable C4 (he grenade replacement): https://gamer-lab.com/eng/mdl_source/THRO
 
 ### Sourcemod (bot navigation, skin changer and more)
 Watch my fake demo tutorial: https://youtu.be/gs2vUx8G0-U 
+Flandre anime model: https://gamebanana.com/mods/171978
