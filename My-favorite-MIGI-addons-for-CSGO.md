@@ -3,8 +3,8 @@
 ### MIGI
 MIGI: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/0_Installation/  
 cefpython3.zip: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/2_Troubleshooting/  
-Steam (csgo legacy) launch options: `-insecure -tickrate 128 +exec _core -language english -console -game migi/csgo`
-HLAE launch options: -insecure -console +exec _core -game migi/csgo
+Steam (csgo legacy) launch options: `-insecure -tickrate 128 +exec _core -language english -console -game migi/csgo`  
+HLAE launch options: `-insecure -console +exec _core -game migi/csgo`
 
 ### Addons
 All addons in one archive: https://drive.google.com/file/d/12JlO0xRkFwJGbpPRG3nPiiKrfKZ9jE6g/view?usp=sharing  
