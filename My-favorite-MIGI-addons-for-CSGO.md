@@ -25,6 +25,7 @@ Old player models + white sas: modified version of the addon above (you can find
 
 ### Weapons
 HD weapons: https://gamebanana.com/mods/171513  
+Low-quality skin texture fix in demos: https://www.youtube.com/watch?v=PqxGBz5qr2M  
 Butterfly fix: ZooL's Discord  
 Galil fix: ZooL's Discord  
 Chainsaw (`give weapon_chainsaw`): https://gamer-lab.com/eng/mdl_source/Chainsaw  
