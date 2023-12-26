@@ -1,4 +1,4 @@
-# Video tutorial: coming soon
+# Video tutorial: https://youtu.be/wLhX5320UQY
 
 ### MIGI
 MIGI: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/0_Installation/  
