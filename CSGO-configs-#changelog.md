@@ -1,4 +1,4 @@
-# 6 january 2024 changelog (i will upload new cfgs a bit later)
+# 6 january 2024 changelog
 
 ### Bugs
 1. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
@@ -27,6 +27,9 @@ Why not to use a huge number (ex: 999999) for this parameter then? Because the d
 > [!TIP]
 > If you don't wanna see `particular [trapcode suit for after effects]` particles through the walls, then choose your depth map and set `z at black` to `4096`, this parameter must be equal to `depthVal`.  
 ![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/290b5a13-a80d-4cc8-9001-fe6d5c0a8d53)
+
+### Link
+Fake demo cfgs and hlae cfgs will be in the same archive from now.  
 
 # 11 july 2023 changelog
 
