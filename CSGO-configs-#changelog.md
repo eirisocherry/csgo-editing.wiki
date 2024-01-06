@@ -59,7 +59,7 @@ I use p_betterparticlesmod_lesssmoke if anyone wonders
 ### Pay attention!  
 1. Better Particles smoke turns green on normal layers when you record greenscreen layers, so record ALPHA (transparent) layers only  
 2. All transparent layers being recorded in .mov format  
-To be able to import .mov footage you have to install the quicktime codec: support.apple.com/kb/dl837?locale=en_US  
+To be able to import .mov footage you have to install the quicktime codec: https://support.apple.com/kb/dl837?locale=en_US  
 Transparent .mov only works in after effects or vegas pro 19+  
 Transparent layers have white outline, to get rid of it apply "Simple Chocker" effect to them in after effects  
 3. DON'T USE .MP4 AND .MOV TOGETHER OR YOUR LAYERS WILL BE UNSYNCED!  
