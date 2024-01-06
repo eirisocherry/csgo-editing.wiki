@@ -1,5 +1,9 @@
 # 6 january 2024 changelog
 
+### How to install/update cfgs?  
+Simply download the cfgs and paste them to csgo\cfg  
+Don't forget to adjust _core.cfg  
+
 ### Bugs
 1. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
 If you have no issues with `good` and `lossless`, then switch them back in `_core.cfg`.  
@@ -64,7 +68,3 @@ PRORESXQ //.mov preset
 utAlpha, utTrue, utLossless, utGood //.avi presets
 LOSSLESS, GOOD, LITE, LOSSLESS13, GOOD13, LITE13 //.mp4 presets
 More information you can find by typing `ffmpeg` in-game
-
-How to install/update cfgs?
-Simply download the cfgs and paste them to csgo\cfg
-Don't forget to adjust _core.cfg
