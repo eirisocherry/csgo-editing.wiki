@@ -30,7 +30,7 @@ Why not to use a huge number (ex: 999999) for this parameter then? Because the d
 - Depth layers were inverted (you don't need to invert it for "fl dof" anymore) 
 - All layers are compatible with Better Particles addon now (https://gamebanana.com/mods/421226)
 I use p_betterparticlesmod_lesssmoke if anyone wonders
-2. M bind speeding up the demo much harder
+2. M bind speeding up the demo much faster
 
 ### Pay attention!
 1. Better Particles smoke turns green on normal layers when you record greenscreen layers, so record ALPHA (transparent) layers only
