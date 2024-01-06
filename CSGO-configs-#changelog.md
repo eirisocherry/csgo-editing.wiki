@@ -1,14 +1,22 @@
 # 6 january 2024 changelog (i will upload new cfgs a bit later)
 
 ### Bugs
-1. Disabled `shouldForceNoVisOverride` on almost every layer, because this function causing troubles on de_inferno and unhides small 3d skybox.  
-If anyone wondering: when this function is enabled (set to 1), it removes the black screen when you fly into the wall.  
-2. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
+1. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
 If you have no issues with `good` and `lossless`, then switch them back in `_core.cfg`.  
+2. Disabled `shouldForceNoVisOverride` on almost every layer, because this function causing troubles on de_inferno and unhides small 3d skybox.  
+If anyone wondering: when this function is enabled (set to 1), it removes the black screen when you fly into the wall.  
+3. Disabled glow/lamps/garland on particle layers.  
+4. Fixed `5wh` layer. Now you able to record it.  
+5. Renamed `5abnormalNoSkyNoViewmodelALPHA` to `5abnormalNoSkyNoGunALPHA`, cuz it was causing `Alias name is too long` error. Now you can use it as well!  
+
+### New HLAE 2.153.1 feature
+Type in `fe`, `advanced`. There will be the new `mirv_input cfg rotLocalSpace 1` command.  
+![Screenshot_5](https://github.com/eirisocherry/csgo-editing/assets/115040224/9e1350c2-5ea8-46b3-af7f-0ab090d6f9dc)  
 
 ### New layers
 `1abnormalNOSMOKE` // normal layer without smoke, hud and flash  
-`6depthEXR` // advanced 24bit depth map for after effects (it has insanely big size, but the depth is very smooth, if you're doing vfx edits and you feel like this depth could make your edits better, then dm me in discord, I will tell you how to use it)  
+`6depthEXR` // advanced 24bit depth map for after effects (it has insanely big size, but the depth is very smooth)  
+![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/84ff5b5b-8a66-456a-b1a7-400e46aa312f)  
 
 ### Depth map change
 Increased `depthVal` from `2048` to `4096` on all depth maps (6depth, 6wdepth, 6depthNoViewmodel). You can change this parameter in `_streams.cfg`.  
