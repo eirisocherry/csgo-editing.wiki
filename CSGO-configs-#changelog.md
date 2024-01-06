@@ -7,7 +7,7 @@ Don't forget to adjust `_core.cfg`
 ### Bugs
 1. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
 If you have no issues with `good` and `lossless`, then switch them back in `_core.cfg`.  
-2. Disabled `shouldForceNoVisOverride` on almost every layer, because this function causing crashes on de_inferno and unhides small 3d skybox that is visible through the walls.  
+2. Disabled `shouldForceNoVisOverride` on almost every layer, because this function causes crashes on de_inferno and unhides small 3d skybox that is visible through the walls.  
 If anyone wondering: when this function is enabled (set to 1), it removes the black screen when you fly into the wall.  
 3. Disabled glow/lamps/garland on particle layers.  
 4. Fixed `5wh` layer. Now you able to record it.  
