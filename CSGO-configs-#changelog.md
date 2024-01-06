@@ -37,7 +37,7 @@ Fake demo cfgs and hlae cfgs will be in the same archive from now.
 
 ### Fake demo configs (_fake.cfg, _items.cfg)
 1. Delayed dropped weapons clean up from 15 to 30 seconds (`sm_barrearmas_interval 30` -> `sm_barrearmas_interval 60`)  
-2. Changed slow down from x0.5 to x0.2 (because killing bots that are bhoping and hitting 360s is hard)  
+2. Changed slow down from x0.5 to x0.2 (because killing bots that are bhoping/hitting 360s is hard)  
 `bind "mouse5" "toggle host_timescale 0.5 1"` -> `bind "mouse5" "toggle host_timescale 0.2 1"`
 3. Deleted knife aliases from `_items.cfg`, because new knife plugin update broke them.  
 4. Deleted `I` `[` `]` binds that were for `!skins` `!knife` and `!gloves`. It's much easier to type all these words in chat, rather than remember what keys they bounded to.  
