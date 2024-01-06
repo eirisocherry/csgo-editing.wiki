@@ -37,7 +37,7 @@ Fake demo cfgs and hlae cfgs will be in the same archive from now.
 `bind "mouse5" "toggle host_timescale 0.5 1"` -> `bind "mouse5" "toggle host_timescale 0.2 1"`
 3. Deleted knife aliases from `_items.cfg`, because new knife plugin update broke them.  
 4. Deleted `I` `[` `]` binds that were for `!skins` `!knife` and `!gloves`. It's much easier to type all these words in chat, rather than remember what keys they bounded to.  
-5. New useful command that allows you to ignore flashbangs.  
+5. New useful command that allows you to ignore flashbangs: `mat_fillrate 1`  
 ![Screenshot_6](https://github.com/eirisocherry/csgo-editing/assets/115040224/0c0e134f-1d2c-429a-b051-0171677b4065)  
 
 # 11 july 2023 changelog
