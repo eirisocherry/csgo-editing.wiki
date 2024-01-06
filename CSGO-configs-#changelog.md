@@ -2,7 +2,7 @@
 
 ### How to install/update cfgs?  
 Simply download the cfgs and paste them to csgo\cfg  
-Don't forget to adjust _core.cfg  
+Don't forget to adjust `_core.cfg`  
 
 ### Bugs
 1. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
