@@ -11,8 +11,11 @@
 > So, I recommend you to download the archive below, it has all the required files which work just perfectly with CSGO  
 > All files you need in one archive (pass `12345`): https://drive.google.com/file/d/1nA4lEuFcA7smM1UyZdhSthHV3XDdhNfA/view?usp=sharing
 #
-### My configs (updated 19 dec 2023)
-Configs: https://drive.google.com/file/d/1kYsbfVH-RP3aWG2D1w6hhHMOxDsdu7iC/view?usp=sharing
+### My configs
+Changelog: https://github.com/eirisocherry/csgo-editing/wiki/CSGO-configs-%23changelog  
+Configs: https://drive.google.com/file/d/1OzXWuGsBbEczCwDec01AEn3sOi_js11Y/view?usp=sharing  
+You need to download: `_core.cfg` `_fake.cfg` `_infomisc.cfg` `_items.cfg` `_itemsfix.cfg` `_itemsfix2.cfg` `_reset.cfg`  
+
 ### MIGI
 MIGI: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/0_Installation/  
 cefpython3.zip: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/2_Troubleshooting/  
