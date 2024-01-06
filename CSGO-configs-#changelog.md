@@ -1,3 +1,25 @@
+# 6 january 2024 changelog (i will upload new cfgs a bit later)
+
+### Bugs
+1. Disabled `shouldForceNoVisOverride` on almost every layer, because this function causing troubles on de_inferno and unhides small 3d skybox.  
+If anyone wondering: when this function is enabled (set to 1), it removes the black screen when you fly into the wall.  
+2. Changed recording presets in `_core.cfg` from `good` and `lossless` to `good13` and `lossless13`, because some gpu's don't support multi-layer recording with these presets.  
+If you have no issues with `good` and `lossless`, then switch them back in `_core.cfg`.  
+
+### New layers
+`1abnormalNOSMOKE` // normal layer without smoke, hud and flash  
+`6depthEXR` // advanced 24bit depth map for after effects (it has insanely big size, but the depth is very smooth, if you're doing vfx edits and you feel like this depth could make your edits better, then dm me in discord, I will tell you how to use it)  
+
+### Depth map change
+Increased `depthVal` from `2048` to `4096` on all depth maps (6depth, 6wdepth, 6depthNoViewmodel). You can change this parameter in `_streams.cfg`.  
+
+`depthVal` is the distance to the farest object on the depth map. If `distance to an object` > `depthVal distance`, then the object won't be drawn on the depth map.  
+Why not to use a huge number (ex: 999999) for this parameter then? Because the depth map will look ugly! But you need to keep it clean, so all effects, which are using depth, will work properly.  
+
+> [!TIP]
+> If you don't wanna see `particular [trapcode suit for after effects]` particles through the walls, then choose your depth map and set `z at black` to `4096`, this parameter must be equal to `depthVal`.  
+![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/290b5a13-a80d-4cc8-9001-fe6d5c0a8d53)
+
 # 11 july 2023 changelog
 
 1. Layers (streams) were completely revamped 
