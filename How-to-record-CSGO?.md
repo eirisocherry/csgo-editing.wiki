@@ -26,7 +26,7 @@ K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm
 ### My configs
 Configs description: https://github.com/eirisocherry/csgo-editing/wiki/Configs-description  
 Changelog: https://github.com/eirisocherry/csgo-editing/wiki/CSGO-configs-%23changelog  
-Configs: https://drive.google.com/file/d/1Qwm5PkgRXM58XqUsmXMUObm2reaqQJ6M/view?usp=sharing  
+Configs: https://drive.google.com/file/d/1YQlJTtb3I0KSvHfuQzfplvGVH_78gssq/view?usp=sharing  
 
 ### SFX
 Lanner (RU): https://www.youtube.com/watch?v=3tlNbpHBch4  
