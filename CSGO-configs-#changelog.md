@@ -1,3 +1,35 @@
+# 13 march 2024 changelog
+
+### Fixed proresxq preset, now it records x2.5 faster
+
+Recording time (8 streams, 125 fps):  
+uttrue (16 sec)  
+good13 (18 sec)  
+good (19.5 sec)  
+new proresxq preset (18.5 sec)  
+old proresxq preset (45 sec)  
+![Screenshot_2](https://github.com/eirisocherry/csgo-editing/assets/115040224/462ba221-b121-460d-8ee3-d243fdeb84b9)  
+
+### MP4 has a decimal framerate when you record in 300/600 fps (means it will be unsynchronized with 300/600 fps videos)  
+![Screenshot_5](https://github.com/eirisocherry/csgo-editing/assets/115040224/d90a7f94-88fc-4073-8edf-1dc3dd8b0e8b)
+
+To get rid of this problem, I changed recording buttons framerate to one mp4 has an integer number with  
+30 -> 75  
+120 -> 125  
+300 -> 250  
+600 -> 500  
+1000 -> 1000  
+![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/81071310-3531-46d9-8c1b-c66c118a3d4b)  
+![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/c5b96f6f-d688-4552-9e5f-c2ccc19acbf2)  
+
+### How to apply the changes?  
+Download the configs: https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
+Move them all with replacement to csgo\cfg
+
+If you already have my configs installed, you only need replace the following files: ```_ffmpeg.cfg``` ```_editing.cfg``` ```_infoediting.cfg```   
+
+
+
 # 6 january 2024 changelog
 
 ### How to install/update cfgs?  
