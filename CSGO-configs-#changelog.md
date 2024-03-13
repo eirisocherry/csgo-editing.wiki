@@ -22,6 +22,14 @@ To get rid of this problem, I changed recording buttons framerate to one mp4 has
 ![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/81071310-3531-46d9-8c1b-c66c118a3d4b)  
 ![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/c5b96f6f-d688-4552-9e5f-c2ccc19acbf2)  
 
+[Quick math] If you make an edit in 24 fps, then:  
+100/(video_fps/composition_fps)=minimal_speed  
+75fps -> 100/(75/24)=32%  
+125fps -> 100/(125/24)=19.2%  
+250fps -> 100/(250/24)=9.6%  
+500fps -> 100/(500/24)=4.8%  
+1000fps -> 100/(1000/24)=2.4%  
+
 ### How to apply the changes?  
 Download the configs: https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
 Move them all with replacement to csgo\cfg
