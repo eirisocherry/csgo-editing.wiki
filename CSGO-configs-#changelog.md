@@ -34,7 +34,7 @@ To get rid of this problem, I changed recording buttons framerate to one mp4 has
 Download the configs: https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
 Move them all with replacement to csgo\cfg
 
-If you already have my configs installed, you only need replace the following files: ```_ffmpeg.cfg``` ```_editing.cfg``` ```_infoediting.cfg```   
+If you already have my configs installed, you only need to replace the following files: ```_ffmpeg.cfg``` ```_editing.cfg``` ```_infoediting.cfg```   
 
 
 
