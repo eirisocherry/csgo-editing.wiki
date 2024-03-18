@@ -13,7 +13,7 @@
 #
 ### My configs
 Changelog: https://github.com/eirisocherry/csgo-editing/wiki/CSGO-configs-%23changelog  
-Configs: https://drive.google.com/file/d/1Qwm5PkgRXM58XqUsmXMUObm2reaqQJ6M/view?usp=sharing   
+Configs: https://drive.google.com/file/d/1YQlJTtb3I0KSvHfuQzfplvGVH_78gssq/view  
 You need to download: `_core.cfg` `_fake.cfg` `_infomisc.cfg` `_items.cfg` `_itemsfix.cfg` `_itemsfix2.cfg` `_reset.cfg`  
 
 ### MIGI
