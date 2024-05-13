@@ -6,4 +6,5 @@
 * [Perfect 3d tracking](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects)
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting-using-depth-map)
 * [How to fix laggy clips?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-fix-laggy-clips%3F)  
-* [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)
+* [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)  
+* [Importing csgo map to element 3d](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
