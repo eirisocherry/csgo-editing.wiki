@@ -9,7 +9,7 @@ Element 3d (after effects plugin): https://www.videocopilot.net/products/element
 
 ### Settings
 Plumber scale `0.01`  
-OBJ scale `501.78` 
+OBJ scale `501.78`  
 Element 3d orientation `y 180->270`  
 Element 3d alignment `from model`  
 Element 3d group position:  
