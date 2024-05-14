@@ -35,4 +35,5 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 4. Import a csgo map into blender via this addon  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/86dce41b-ff5b-4854-bf2e-bef02be5834e)
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6af23ea1-3719-4d2c-985f-f6019854e537)
-
+5. Export map as .obj  
+![Screenshot_86](https://github.com/eirisocherry/csgo-editing/assets/115040224/46ea17bd-0f97-41a1-95be-97040f678d3b)
