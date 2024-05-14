@@ -1,10 +1,9 @@
 # Video tutorial: 
 
-## Benefits  
-Why would you do that? What the point of importing hlae camera to blender?  
-- You will be able to get a cryptomatte pass (with this pass you can mask any object on the map in 1 click)  
-- You can properly compose a 3d scene  
-- 
+### Benefits  
+Why would you do that? What's the point of importing hlae camera to blender?  
+- Cryptomatte pass (with this pass in after effects you can mask any object in 1 click)  
+- You can properly compose a 3d scene into your 2d footage  
 
 ### Stuff
 BSPSource (csgo map extractor): https://github.com/ata4/bspsrc/releases  
