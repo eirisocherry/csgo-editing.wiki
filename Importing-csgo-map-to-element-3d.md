@@ -24,7 +24,7 @@ z;
 ```
 Slider control value `-11.545`  
 
-# Step by step  
+## Step by step  
 1. Record some cinematics with camera layer enabled and import it to after effects:  
 https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
 https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects 
