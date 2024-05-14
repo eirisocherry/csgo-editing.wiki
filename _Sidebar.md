@@ -8,3 +8,4 @@
 * [How to fix laggy clips?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-fix-laggy-clips%3F)  
 * [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)  
 * [Importing csgo map to element 3d](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
+* [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
