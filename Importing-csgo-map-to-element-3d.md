@@ -36,4 +36,12 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/86dce41b-ff5b-4854-bf2e-bef02be5834e)
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6af23ea1-3719-4d2c-985f-f6019854e537)
 5. Export map as .obj  
+![Screenshot_85](https://github.com/eirisocherry/csgo-editing/assets/115040224/64e4d8d0-be9a-413f-bc30-d6ecf36921c7)
 ![Screenshot_86](https://github.com/eirisocherry/csgo-editing/assets/115040224/46ea17bd-0f97-41a1-95be-97040f678d3b)
+6. Import the obj map into element 3d  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/3a30d04e-219d-41a9-8787-7ec93f35ed06)
+7. Rotate the map by 90 degrees `y 180->270` and set alignment (anchor point) `from model`  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/e10992db-ad5a-4b9c-bf91-8d1113b7571e)
+8. Apply expressions and add slider control with `-11.545` value  
+Make sure you camera name is "HLAE CamIO Camera", otherwise expressions will not work.  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/18ac896c-ff2b-4902-a077-b0a7871da24d)
