@@ -23,3 +23,16 @@ z = thisComp.layer("HLAE CamIO Camera").transform.position[2]*effect("Slider Con
 z;
 ```
 Slider control value = `-11.545`  
+
+# Step by step  
+1. Record some cinematics with camera layer enabled and import it to after effects:  
+https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
+https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects 
+2. Extract a csgo map (ex: de_mirage.bsp) with BSPSource, all you need is .vmf file (mesh of the map)  
+3. Install Plumber 1.0 addon for blender 3.2  
+![Screenshot_84](https://github.com/eirisocherry/csgo-editing/assets/115040224/49e3f953-d9af-47b1-a107-ad14a2671271)  
+![Screenshot_83](https://github.com/eirisocherry/csgo-editing/assets/115040224/061ce35c-0352-4a5e-a738-b102984e0726)  
+4. Import a csgo map into blender via this addon  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/86dce41b-ff5b-4854-bf2e-bef02be5834e)
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6af23ea1-3719-4d2c-985f-f6019854e537)
+
