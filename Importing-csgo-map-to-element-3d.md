@@ -44,4 +44,8 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/e10992db-ad5a-4b9c-bf91-8d1113b7571e)
 8. Apply expressions and add slider control with `-11.545` value  
 Make sure you camera name is "HLAE CamIO Camera", otherwise expressions will not work.  
-![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/18ac896c-ff2b-4902-a077-b0a7871da24d)
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/18ac896c-ff2b-4902-a077-b0a7871da24d)  
+9. If the imported map doesn't perfectly fit the footage, try different slider control values from `-11.540` to `11.550`  
+9.1. If the map is completely off, make sure you properly imported hlae camera  
+Before importing the camera, composition's fps must be set to the original fps of a footage (ex: 300fps) and time remapping sholdn't be applied.  
+10. If you did everything correctly, you can enjoy your perfectly 3d tracked obj map.  
