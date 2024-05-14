@@ -22,7 +22,7 @@ y = thisComp.layer("HLAE CamIO Camera").transform.position[1]*effect("Slider Con
 z = thisComp.layer("HLAE CamIO Camera").transform.position[2]*effect("Slider Control")("Slider");
 z;
 ```
-Slider control value = `-11.545`  
+Slider control value `-11.545`  
 
 # Step by step  
 1. Record some cinematics with camera layer enabled and import it to after effects:  
