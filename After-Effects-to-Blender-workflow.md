@@ -13,6 +13,8 @@ Blender 3.2 (3d software): https://download.blender.org/release/Blender3.2/blend
 Plumber 1.0 (csgo map importer): https://github.com/lasa01/Plumber/releases/tag/v1.0.0  
 After Effects 2019  
 After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
+EFX Z Depth Tools: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view
+
 
 ## Step by step  
 <details>
@@ -92,6 +94,36 @@ If you want to add a backlot to the camera:
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/77776327-2c51-4424-bb6f-d1f093956333)  
 If you want to see the original colors of the video in a viewport:  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/b564ce21-6ad2-4771-8e57-b985da3cd5f3)  
+</pre>
+<br>
+</details>
+
+<details>
+<summary> Z-depth combine in blender </summary>
+<pre>
+ 
+![Screenshot_47](https://github.com/eirisocherry/csgo-editing/assets/115040224/765b5284-a464-4d67-a4d0-ee1e8c22f090)
+</pre>
+<br>
+</details>
+
+<details>
+<summary> Z-depth combine in after effects </summary>
+<pre>
+
+EFX Z Depth Tools...
+</pre>
+<br>
+</details>
+
+
+
+<details>
+<summary> Cryptomatte pass </summary>
+<pre>
+
+
+
 </pre>
 <br>
 </details>
