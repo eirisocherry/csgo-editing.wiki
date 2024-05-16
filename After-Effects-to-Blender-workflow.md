@@ -65,7 +65,7 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 
 
 <details>
-<summary> Rotating the map by 90 degree, so imported After Effects camera faces the right direction </summary>
+<summary> Rotating the map by 90 degree, so imported after effects camera faces the right direction </summary>
 <pre>
 
 1. Move 3d cursor to the center of the world, so new objects spawn here  
@@ -80,6 +80,17 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/17d858b5-9dad-4348-9419-014562bfe5ec)
 4. Select the empty and rotate it by 90 degrees    
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6f5b3233-1a73-4e97-80fd-361f540dcb9d)
+</pre>
+<br>
+</details>
+
+
+
+<details>
+<summary> Fixing skybox and decals </summary>
+<pre>
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/14c3488c-7b2e-4fe5-853e-b3a31256e2d9)
+
 </pre>
 <br>
 </details>
