@@ -89,8 +89,8 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 <details>
 <summary> Fixing skybox and decals </summary>
 <pre>
-![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/296bc8ec-ffdd-4566-aa6a-1532165ceb59)
 
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/296bc8ec-ffdd-4566-aa6a-1532165ceb59)
 </pre>
 <br>
 </details>
