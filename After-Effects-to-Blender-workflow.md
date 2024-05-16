@@ -87,7 +87,7 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 
 
 <details>
-<summary> Fixing skybox and decals </summary>
+<summary> Fixing skybox and transparent textures </summary>
 <pre>
 
 On EEVEE renderer transparent textures appear on z-depth pass incorrectly, to fix this, you need to adjust these two options: 
