@@ -15,21 +15,39 @@ After Effects 2019
 After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
 
 ## Step by step  
+<details>
+<summary> Recording </summary>
+<pre>
 
-### Recording  
 Record some cinematics with camera layer enabled and import it to after effects:  
 https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
 https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects  
+</pre>
+<br>
+</details>
 
-### Exporting AE camera to blender  
+
+
+<details>
+<summary> Exporting AE camera to blender </summary>
+<pre>
+
 1. Export after effects camera via after-effects-to-blender-export script  
 ![Screenshot_1](https://github.com/eirisocherry/csgo-editing/assets/115040224/468f2b60-78a7-4c92-8c47-0209f18a866e)  
 ![Screenshot_2](https://github.com/eirisocherry/csgo-editing/assets/115040224/0e6feee6-5954-4ada-8134-92971b0591ea)  
 2. Import exported camera to blender via after-effects-to-blender-export addon  
 ![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/15a35db4-1860-4dd9-8c4c-d9b863fd62d9)  
 ![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/042c55ba-3b6a-4a38-9171-74946a258204)  
+</pre>
+<br>
+</details>
 
-### Exporting csgo map and importing it to blender  
+
+
+<details>
+<summary> Exporting csgo map and importing it to blender </summary>
+<pre>
+
 1. Extract a csgo map (ex: de_mirage.bsp) with BSPSource, all you need is .vmf file (mesh of the map)  
 2. Install Plumber 1.0 addon for blender 3.2  
 ![Screenshot_84](https://github.com/eirisocherry/csgo-editing/assets/115040224/49e3f953-d9af-47b1-a107-ad14a2671271)  
@@ -38,8 +56,16 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/86dce41b-ff5b-4854-bf2e-bef02be5834e)  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6af23ea1-3719-4d2c-985f-f6019854e537)  
 4. Fix skybox  
+</pre>
+<br>
+</details>
 
-### Rotating the map by 90 degree, so imported After Effects camera faces the right direction  
+
+
+<details>
+<summary> Rotating the map by 90 degree, so imported After Effects camera faces the right direction </summary>
+<pre>
+
 1. Move 3d cursor to the center of the world, so new objects spawn here  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/661933d1-26cd-441c-ad5f-a6e93c43d9ff)  
 2. Add a null (empty "plain axes")  
@@ -52,9 +78,20 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/17d858b5-9dad-4348-9419-014562bfe5ec)
 4. Select the empty and rotate it by 90 degrees    
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/6f5b3233-1a73-4e97-80fd-361f540dcb9d)
+</pre>
+<br>
+</details>
 
-### Rendering
+
+
+<details>
+<summary> Rendering </summary>
+<pre>
+
 If you want to add a backlot to the camera:  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/77776327-2c51-4424-bb6f-d1f093956333)  
 If you want to see the original colors of the video in a viewport:  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/b564ce21-6ad2-4771-8e57-b985da3cd5f3)  
+</pre>
+<br>
+</details>
