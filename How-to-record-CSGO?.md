@@ -24,7 +24,6 @@ Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/
 K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm  
 
 ### My configs
-Description: https://github.com/eirisocherry/csgo-editing/wiki/Configs-description  
 Download: https://github.com/eirisocherry/csgo-editing/releases
 
 ### SFX
