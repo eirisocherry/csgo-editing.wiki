@@ -12,9 +12,7 @@
 > All files you need in one archive (pass `12345`): https://drive.google.com/file/d/1nA4lEuFcA7smM1UyZdhSthHV3XDdhNfA/view?usp=sharing
 #
 ### My configs
-Changelog: https://github.com/eirisocherry/csgo-editing/wiki/CSGO-configs-%23changelog  
-Configs: https://drive.google.com/file/d/1YQlJTtb3I0KSvHfuQzfplvGVH_78gssq/view  
-You need to download: `_core.cfg` `_fake.cfg` `_infomisc.cfg` `_items.cfg` `_itemsfix.cfg` `_itemsfix2.cfg` `_reset.cfg`  
+Download: https://github.com/eirisocherry/csgo-editing/releases
 
 ### MIGI
 MIGI: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/0_Installation/  
