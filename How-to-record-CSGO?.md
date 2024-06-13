@@ -20,6 +20,8 @@ Recommended resolution: 1920x816 (resolution sides must have even numbers or you
 
 ### Other programs
 FFMPEG (for video recording in hlae): https://ffmpeg.org/download.html  
+Ut Video Codec (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
+Quicktime Codec (.mov): https://support.apple.com/en-us/106375  
 Notepad++ (handy notepad): https://notepad-plus-plus.org/downloads/  
 K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm  
 
