@@ -29,8 +29,8 @@ K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm
 Download: https://github.com/eirisocherry/csgo-editing/releases
 
 ### SFX
-Lanner (RU): https://www.youtube.com/watch?v=3tlNbpHBch4  
-Alan (EN): https://www.youtube.com/watch?v=m76P_BXv4yw  
+RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
+EN: https://www.youtube.com/watch?v=m76P_BXv4yw  
 
 ### Misc
 Skyboxes: https://drive.google.com/file/d/16DOz_j0gGFRMenAAuec-YSrXPOvHzn7z/view?usp=share_link
