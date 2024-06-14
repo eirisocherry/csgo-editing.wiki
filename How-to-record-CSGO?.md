@@ -4,7 +4,7 @@
 > How to launch CSGO now that CS2 is out (00:17-01:01): https://youtu.be/PtdO_I-fBRo
 #
 ### Demos
-My own demos: https://drive.google.com/drive/folders/1chM4cvU1efaXo_sYCtxCl1wBQrD7KilV?usp=sharing  
+My own demos: https://t.me/works_by_rikki  
 MN Demos: https://www.youtube.com/c/MNDemos  
 Typical Apple: https://www.youtube.com/c/TypicalApple1  
 
