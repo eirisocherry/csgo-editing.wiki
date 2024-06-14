@@ -21,5 +21,5 @@ thisComp.activeCamera.fromWorld(lightLayer.transform.position)
 EFX Z Depth Tools: https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing
 #
 ### Free "Illusory Wishes" project (Install UtVideo codec first)  
-Project: https://drive.google.com/file/d/1vyDwkiRPp23SlegdU3pVSJWFBKReRZhI/view?usp=sharing  
+Project: https://t.me/works_by_rikki/22  
 Preview: https://www.youtube.com/watch?v=OF8pQQV_YBg  
