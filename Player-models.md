@@ -6,12 +6,12 @@ Activate the command and rejoin the demo:
 `mirv_models replace byWcName add <WhatToReplace> <ReplaceWith>` -> replace a player model  
 
 Example #1:  
-`mirv_models replace byWcName add "models/player/custom_player/legacy/tm_phoenix_variantA.mdl" "models/player/custom_player/legacy/tm_anarchist_variantA.mdl"`  
-This command replaces phoenix terrorist (varA) model with the anarchist terrorist (varA) model.  
+`mirv_models replace byWcName add "models/player/custom_player/legacy/tm_leet_variantE.mdl" "models/player/custom_player/legacy/tm_anarchist_variantA.mdl"`  
+This command replaces leet terrorist (variantE) model with the anarchist terrorist (variantA) model.  
 
 Example #2:  
-`mirv_models replace byWcName add "models/player/custom_player/legacy/tm_phoenix\*.mdl" "models/player/custom_player/legacy/tm_anarchist_variantA.mdl"`  
-Replaces all phoenix models with anarchist (varA) model.  
+`mirv_models replace byWcName add "models/player/custom_player/legacy/tm_leet\*.mdl" "models/player/custom_player/legacy/tm_pirate_variantD.mdl"`  
+Replaces all leet terrorists with the pirate (variantD) terrorist.  
 The wildcard `\*` means that all models whose paths start with the specified path before `\*` will be replaced.  
 
 `mirv_models replace byWcName print` -> show your replacements  
