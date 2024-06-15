@@ -1,8 +1,11 @@
-# Video tutorial: https://youtu.be/nyrF_EJuEvU
+# Video tutorials
+1st part: https://youtu.be/nyrF_EJuEvU  
+2nd part: soon  
 
 > [!NOTE]
 > How to launch CSGO now that CS2 is out (00:17-01:01): https://youtu.be/PtdO_I-fBRo
 #
+
 ### Demos
 My own demos: https://t.me/works_by_rikki  
 MN Demos: https://www.youtube.com/c/MNDemos  
@@ -32,6 +35,9 @@ Download: https://github.com/eirisocherry/csgo-editing/releases
 nSkinz: https://github.com/advancedfx/nSkinz/releases  
 Names of all skins, knives, gloves etc: https://wiki.cs.money/  
 Player model list: https://github.com/eirisocherry/csgo-editing/wiki/Player-models  
+
+### High precision 24bit depth
+ProEXR plugin: https://www.fnord.com/  
 
 ### SFX
 RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
