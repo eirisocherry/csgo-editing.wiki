@@ -30,7 +30,7 @@ Download: https://github.com/eirisocherry/csgo-editing/releases
 
 ### Skins
 nSkinz: https://github.com/advancedfx/nSkinz/releases  
-Skin list: https://wiki.cs.money/  
+Names of all skins, knives, gloves etc: https://wiki.cs.money/  
 
 ### SFX
 RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
