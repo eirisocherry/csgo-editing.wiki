@@ -20,6 +20,7 @@ The wildcard `\*` means that all models whose paths start with the specified pat
 ### Custom player models  
 https://gamebanana.com/mods/cats/7395  
 http://gamer-lab.com/eng/source/Player_models/CSGO/Server-Side_Players  
+Hu Tao: https://gamebanana.com/mods/354585  
  
 ### How to replace a player model with a custom one?  
 1. Extract custom player's 'models' and 'materials' to the "...\csgo"  
