@@ -8,9 +8,10 @@
 * [How to fix laggy clips?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-fix-laggy-clips%3F)  
 #
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
+* [Configs information](https://github.com/eirisocherry/csgo-editing/wiki/Configs-description)  
 * [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
-* [Sound list](https://github.com/eirisocherry/csgo-editing/wiki/Sound-list)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
+* [Sound list](https://github.com/eirisocherry/csgo-editing/wiki/Sound-list)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
 #
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
