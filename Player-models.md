@@ -55,6 +55,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### FBI
 ```
 "models/player/custom_player/legacy/ctm_fbi\*.mdl"  
+"models/player/custom_player/legacy/ctm_fbi.mdl"  
 "models/player/custom_player/legacy/ctm_fbi_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_fbi_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_fbi_variantC.mdl"  
@@ -73,6 +74,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### GIGN
 ```
 "models/player/custom_player/legacy/ctm_gign\*.mdl"  
+"models/player/custom_player/legacy/ctm_gign.mdl"  
 "models/player/custom_player/legacy/ctm_gign_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_gign_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_gign_variantC.mdl"  
@@ -82,6 +84,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### GSG9
 ```
 "models/player/custom_player/legacy/ctm_gsg9\*.mdl"  
+"models/player/custom_player/legacy/ctm_gsg9.mdl"  
 "models/player/custom_player/legacy/ctm_gsg9_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_gsg9_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_gsg9_variantC.mdl"  
@@ -91,7 +94,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### IDF
 ```
 "models/player/custom_player/legacy/ctm_idf\*.mdl"  
-"models/player/custom_player/legacy/ctm_idf_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_idf.mdl"  
 "models/player/custom_player/legacy/ctm_idf_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_idf_variantC.mdl"  
 ...
@@ -100,6 +103,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### SAS
 ```
 "models/player/custom_player/legacy/ctm_sas\*.mdl"  
+"models/player/custom_player/legacy/ctm_sas.mdl"  
 "models/player/custom_player/legacy/ctm_sas_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_sas_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_sas_variantC.mdl"  
@@ -109,6 +113,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### ST6
 ```
 "models/player/custom_player/legacy/ctm_st6\*.mdl"  
+"models/player/custom_player/legacy/ctm_st6.mdl"  
 "models/player/custom_player/legacy/ctm_st6_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_st6_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_st6_variantC.mdl"  
@@ -118,6 +123,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### SWAT
 ```
 "models/player/custom_player/legacy/ctm_swat\*.mdl"  
+"models/player/custom_player/legacy/ctm_swat.mdl"  
 "models/player/custom_player/legacy/ctm_swat_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_swat_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_swat_variantC.mdl"  
@@ -131,6 +137,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### Anarchist
 ```
 "models/player/custom_player/legacy/tm_anarchist\*.mdl"  
+"models/player/custom_player/legacy/tm_anarchist.mdl"  
 "models/player/custom_player/legacy/tm_anarchist_variantA.mdl"  
 "models/player/custom_player/legacy/tm_anarchist_variantB.mdl"  
 "models/player/custom_player/legacy/tm_anarchist_variantC.mdl"  
@@ -176,6 +183,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### Phoenix
 ```
 "models/player/custom_player/legacy/tm_phoenix\*.mdl"  
+"models/player/custom_player/legacy/tm_phoenix.mdl"  
 "models/player/custom_player/legacy/tm_phoenix_variantA.mdl"  
 "models/player/custom_player/legacy/tm_phoenix_variantB.mdl"  
 "models/player/custom_player/legacy/tm_phoenix_variantC.mdl"  
@@ -185,6 +193,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### Pirate
 ```
 "models/player/custom_player/legacy/tm_pirate\*.mdl"  
+"models/player/custom_player/legacy/tm_pirate.mdl"  
 "models/player/custom_player/legacy/tm_pirate_variantA.mdl"  
 "models/player/custom_player/legacy/tm_pirate_variantB.mdl"  
 "models/player/custom_player/legacy/tm_pirate_variantC.mdl"  
@@ -194,6 +203,7 @@ This command replaces all phoenix terrorist models with the hutao model
 ### Separatist
 ```
 "models/player/custom_player/legacy/tm_separatist\*.mdl"  
+"models/player/custom_player/legacy/tm_separatist.mdl"  
 "models/player/custom_player/legacy/tm_separatist_variantA.mdl"  
 "models/player/custom_player/legacy/tm_separatist_variantB.mdl"  
 "models/player/custom_player/legacy/tm_separatist_variantC.mdl"  
@@ -203,8 +213,15 @@ This command replaces all phoenix terrorist models with the hutao model
 ### Professionals
 ```
 "models/player/custom_player/legacy/tm_professional\*.mdl"  
+"models/player/custom_player/legacy/tm_professional.mdl"  
 "models/player/custom_player/legacy/tm_professional_var1.mdl"  
 "models/player/custom_player/legacy/tm_professional_var2.mdl"  
 "models/player/custom_player/legacy/tm_professional_var3.mdl"  
+...
+"models/player/custom_player/legacy/tm_professional_varF.mdl"  
+"models/player/custom_player/legacy/tm_professional_varF1.mdl"  
+"models/player/custom_player/legacy/tm_professional_varF2.mdl"  
+"models/player/custom_player/legacy/tm_professional_varG.mdl"  
+"models/player/custom_player/legacy/tm_professional_varH.mdl"  
 ...
 ```
