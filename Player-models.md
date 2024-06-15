@@ -216,10 +216,11 @@ This command replaces all phoenix terrorist models with the hutao model
 "models/player/custom_player/legacy/tm_professional_var2.mdl"  
 "models/player/custom_player/legacy/tm_professional_var3.mdl"  
 ...
-"models/player/custom_player/legacy/tm_professional_varF.mdl"  
-"models/player/custom_player/legacy/tm_professional_varF1.mdl"  
-"models/player/custom_player/legacy/tm_professional_varF2.mdl"  
-"models/player/custom_player/legacy/tm_professional_varG.mdl"  
-"models/player/custom_player/legacy/tm_professional_varH.mdl"  
+"models/player/custom_player/legacy/tm_professional_varf.mdl"  
+"models/player/custom_player/legacy/tm_professional_varf1.mdl"  
+"models/player/custom_player/legacy/tm_professional_varf2.mdl"  
+...
+"models/player/custom_player/legacy/tm_professional_varg.mdl"  
+"models/player/custom_player/legacy/tm_professional_varh.mdl"  
 ...
 ```
