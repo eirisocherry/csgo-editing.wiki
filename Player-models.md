@@ -129,12 +129,40 @@ This command replaces all phoenix terrorist models with the hutao model
 ![T](https://github.com/eirisocherry/csgo-editing/assets/115040224/27093506-66bf-4b0f-9d06-a6f01c0bfaa1)  
 
 ### Anarchist
+```
+"models/player/custom_player/legacy/tm_anarchist\*.mdl"  
+"models/player/custom_player/legacy/tm_anarchist_variantA.mdl"  
+"models/player/custom_player/legacy/tm_anarchist_variantB.mdl"  
+"models/player/custom_player/legacy/tm_anarchist_variantC.mdl"  
+...
+```
 
 ### Balkan
+```
+"models/player/custom_player/legacy/tm_balkan\*.mdl"  
+"models/player/custom_player/legacy/tm_balkan_variantA.mdl"  
+"models/player/custom_player/legacy/tm_balkan_variantB.mdl"  
+"models/player/custom_player/legacy/tm_balkan_variantC.mdl"  
+...
+```
 
 ### Jumpsuit
+```
+"models/player/custom_player/legacy/tm_jumpsuit\*.mdl"  
+"models/player/custom_player/legacy/tm_jumpsuit_variantA.mdl"  
+"models/player/custom_player/legacy/tm_jumpsuit_variantB.mdl"  
+"models/player/custom_player/legacy/tm_jumpsuit_variantC.mdl"  
+...
+```
 
 ### Jungle Raider
+```
+"models/player/custom_player/legacy/tm_jungle_raider\*.mdl"  
+"models/player/custom_player/legacy/tm_jungle_raider_variantA.mdl"  
+"models/player/custom_player/legacy/tm_jungle_raider_variantB.mdl"  
+"models/player/custom_player/legacy/tm_jungle_raider_variantC.mdl"  
+...
+```
 
 ### Leet
 ```
@@ -146,10 +174,37 @@ This command replaces all phoenix terrorist models with the hutao model
 ```
 
 ### Phoenix
+```
+"models/player/custom_player/legacy/tm_phoenix\*.mdl"  
+"models/player/custom_player/legacy/tm_phoenix_variantA.mdl"  
+"models/player/custom_player/legacy/tm_phoenix_variantB.mdl"  
+"models/player/custom_player/legacy/tm_phoenix_variantC.mdl"  
+...
+```
 
 ### Pirate
+```
+"models/player/custom_player/legacy/tm_pirate\*.mdl"  
+"models/player/custom_player/legacy/tm_pirate_variantA.mdl"  
+"models/player/custom_player/legacy/tm_pirate_variantB.mdl"  
+"models/player/custom_player/legacy/tm_pirate_variantC.mdl"  
+...
+```
 
 ### Separatist
+```
+"models/player/custom_player/legacy/tm_separatist\*.mdl"  
+"models/player/custom_player/legacy/tm_separatist_variantA.mdl"  
+"models/player/custom_player/legacy/tm_separatist_variantB.mdl"  
+"models/player/custom_player/legacy/tm_separatist_variantC.mdl"  
+...
+```
 
 ### Professionals
-
+```
+"models/player/custom_player/legacy/tm_professional\*.mdl"  
+"models/player/custom_player/legacy/tm_professional_var1.mdl"  
+"models/player/custom_player/legacy/tm_professional_var2.mdl"  
+"models/player/custom_player/legacy/tm_professional_var3.mdl"  
+...
+```
