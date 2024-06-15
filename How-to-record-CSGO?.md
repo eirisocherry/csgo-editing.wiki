@@ -28,6 +28,9 @@ K-Lite Codec Pack (standart): https://codecguide.com/download_kl.htm
 ### My configs
 Download: https://github.com/eirisocherry/csgo-editing/releases
 
+# Skins
+nSkinz: https://github.com/advancedfx/nSkinz/releases  
+
 ### SFX
 RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
 EN: https://www.youtube.com/watch?v=m76P_BXv4yw  
