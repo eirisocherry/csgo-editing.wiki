@@ -49,7 +49,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_diver_variantA.mdl"  
 "models/player/custom_player/legacy/ctm_diver_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_diver_variantC.mdl"  
-...
 ```
 
 ### FBI
@@ -64,7 +63,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_fbi_variantF.mdl"  
 "models/player/custom_player/legacy/ctm_fbi_variantG.mdl"  
 "models/player/custom_player/legacy/ctm_fbi_variantH.mdl"  
-...
 ```
 
 ### Gendarmerie
@@ -75,7 +73,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_gendarmerie_variantC.mdl"  
 "models/player/custom_player/legacy/ctm_gendarmerie_variantD.mdl"  
 "models/player/custom_player/legacy/ctm_gendarmerie_variantE.mdl"  
-...
 ```
 
 ### GIGN
@@ -86,7 +83,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_gign_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_gign_variantC.mdl"  
 "models/player/custom_player/legacy/ctm_gign_variantD.mdl"  
-...
 ```
 
 ### GSG9
@@ -97,7 +93,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_gsg9_variantB.mdl"  
 "models/player/custom_player/legacy/ctm_gsg9_variantC.mdl"  
 "models/player/custom_player/legacy/ctm_gsg9_variantD.mdl"  
-...
 ```
 
 ### IDF
@@ -109,7 +104,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_idf_variantD.mdl"  
 "models/player/custom_player/legacy/ctm_idf_variantE.mdl"  
 "models/player/custom_player/legacy/ctm_idf_variantF.mdl"  
-...
 ```
 
 ### SAS
@@ -123,7 +117,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_sas_variantE.mdl"  
 "models/player/custom_player/legacy/ctm_sas_variantF.mdl"  
 "models/player/custom_player/legacy/ctm_sas_variantG.mdl"  
-...
 ```
 
 ### ST6
@@ -140,8 +133,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_st6_variantJ.mdl"  
 "models/player/custom_player/legacy/ctm_st6_variantK.mdl"  
 "models/player/custom_player/legacy/ctm_st6_variantL.mdl"  
-
-...
 ```
 
 ### SWAT
@@ -159,7 +150,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/ctm_swat_variantI.mdl"  
 "models/player/custom_player/legacy/ctm_swat_variantJ.mdl"  
 "models/player/custom_player/legacy/ctm_swat_variantK.mdl"  
-...
 ```
 
 ## Terrorists
@@ -174,7 +164,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_anarchist_variantB.mdl"  
 "models/player/custom_player/legacy/tm_anarchist_variantC.mdl"  
 "models/player/custom_player/legacy/tm_anarchist_variantD.mdl"  
-...
 ```
 
 ### Balkan
@@ -192,7 +181,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_balkan_variantJ.mdl"  
 "models/player/custom_player/legacy/tm_balkan_variantK.mdl"  
 "models/player/custom_player/legacy/tm_balkan_variantL.mdl"  
-...
 ```
 
 ### Jumpsuit
@@ -201,7 +189,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_jumpsuit_variantA.mdl"  
 "models/player/custom_player/legacy/tm_jumpsuit_variantB.mdl"  
 "models/player/custom_player/legacy/tm_jumpsuit_variantC.mdl"  
-...
 ```
 
 ### Jungle Raider
@@ -215,7 +202,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_jungle_raider_variantF.mdl"  
 "models/player/custom_player/legacy/tm_jungle_raider_variantG.mdl"  
 "models/player/custom_player/legacy/tm_jungle_raider_variantH.mdl"  
-...
 ```
 
 ### Leet
@@ -232,7 +218,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_leet_variantI.mdl"  
 "models/player/custom_player/legacy/tm_leet_variantJ.mdl"  
 "models/player/custom_player/legacy/tm_leet_variantK.mdl"  
-...
 ```
 
 ### Phoenix
@@ -247,7 +232,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_phoenix_variantG.mdl"  
 "models/player/custom_player/legacy/tm_phoenix_variantH.mdl"  
 "models/player/custom_player/legacy/tm_phoenix_variantI.mdl"  
-...
 ```
 
 ### Pirate
@@ -258,7 +242,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_pirate_variantB.mdl"  
 "models/player/custom_player/legacy/tm_pirate_variantC.mdl"  
 "models/player/custom_player/legacy/tm_pirate_variantD.mdl"  
-...
 ```
 
 ### Separatist
@@ -269,7 +252,6 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_separatist_variantB.mdl"  
 "models/player/custom_player/legacy/tm_separatist_variantC.mdl"  
 "models/player/custom_player/legacy/tm_separatist_variantD.mdl"  
-...
 ```
 
 ### Professionals
@@ -286,10 +268,8 @@ This command replaces leet terrorist (variantE) with the hutao model
 "models/player/custom_player/legacy/tm_professional_varf3.mdl"  
 "models/player/custom_player/legacy/tm_professional_varf4.mdl"  
 "models/player/custom_player/legacy/tm_professional_varf5.mdl"  
-...
 "models/player/custom_player/legacy/tm_professional_varg.mdl"  
 "models/player/custom_player/legacy/tm_professional_varh.mdl"  
 "models/player/custom_player/legacy/tm_professional_vari.mdl"  
 "models/player/custom_player/legacy/tm_professional_varj.mdl"  
-...
 ```
