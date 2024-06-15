@@ -287,8 +287,7 @@ mirv_streams edit EMPTYBASEFX detachCommands ""				//disables the commands for o
 //RANDOM THINGS THAT MIGHT BE HELPFUL//
 ///////////////////////////////////////
 
-//mirv_fix oldDuckFix 1																										//fixes crouch stuck on old demos
-
+//mirv_fix oldDuckFix 1		//fixes crouch stuck on old demos
 //mirv_streams edit LAYERNAME actionFilter add "particle/vistasmokev1/vistasmokev1_smokegrenade" noDraw		//smoke removal
 //mirv_streams edit LAYERNAME actionFilter add "particle/vistasmokev1/vistasmokev1_fire" noDraw			//smoke removal	
 
@@ -298,6 +297,6 @@ mirv_streams edit EMPTYBASEFX detachCommands ""				//disables the commands for o
 //mirv_streams edit LAYERNAME actionFilter addEx name=particle/particle_flares/particle_flare_gray action=noDraw	//removes black smoke from molotovs
 //mirv_streams edit LAYERNAME actionFilter addEx name=particle/particle_flares/particle_flare_001_nodepth_noz action=noDraw	//removes black smoke from molotovs
 
-//r_staticlight_streams 1 																									//fixes black trains on de_train
+//r_staticlight_streams 1 	//fixes black trains on de_train
 //r_staticlight_streams 1; mat_ambient_light_r 0.1; mat_ambient_light_g 0.1; mat_ambient_light_b 0.1 	//fixes tetris boxes on de_mirage
 ```
