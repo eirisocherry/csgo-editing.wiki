@@ -12,7 +12,6 @@
 * [Sound list](https://github.com/eirisocherry/csgo-editing/wiki/Sound-list)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
-* [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)  
 #
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
