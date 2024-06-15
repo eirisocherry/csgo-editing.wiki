@@ -152,11 +152,11 @@ mirv_streams edit LAYERNAME shouldForceNoVisOverride 1			//if 1 -> disables the 
 very powerful tool, that I used a lot when was creating layers
 
 all I can say about it is that the priority of this thing works backwards, look at these lines:
-mirv_streams edit LAYERNAME actionFilter clear																	//clears actions
+mirv_streams edit LAYERNAME actionFilter clear									//clears actions
 mirv_streams edit LAYERNAME actionFilter addEx "className=predicted_viewmodel"  "action=drawmatte"		//(+) viewmodel
 mirv_streams edit LAYERNAME actionfilter addEx "name=models/weapons/shared/shells/\*" "action=drawmatte"	//(+) shells
 mirv_streams edit LAYERNAME actionFilter addEx "textureGroup=SkyBox textures" "action=nodrawmatte"		//[x] skybox
-mirv_streams edit LAYERNAME actionFilter addEx "action=noDrawmatte"												//no draws everything but above	
+mirv_streams edit LAYERNAME actionFilter addEx "action=noDrawmatte"						//no draws everything but above	
 
 the first thing actionfilter do is clears itself then "no draws everything but above", "[x] disables skybox", "(+) adds shells" etc... keep it in mind
 
