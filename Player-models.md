@@ -32,10 +32,8 @@ This command replaces all phoenix terrorist models with the hutao model
 5. Rejoin the demo, enjoy!  
 
 > [!WARNING]  
-> 1. You can't replace a viewmodel.  
+> 1. You can't replace a viewmodel with the command, but you can do it with MIGI.    
 > 2. After replacing player models, your viewmodel will most likely disappear, so make sure to record the POV before doing any replacements.  
-
-
 
 # Player model list (Images by [Adenex](https://www.youtube.com/@AdenexVFX)) 
 
