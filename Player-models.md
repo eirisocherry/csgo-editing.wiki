@@ -25,9 +25,9 @@ http://gamer-lab.com/eng/source/Player_models/CSGO/Server-Side_Players
 1. Extract custom player's 'models' and 'materials' to the .../csgo  
 2. Go to the 'models' folder and find .mdl file  
 3. Copy the path to this .mdl starting with models/player/custom_player...  
-ex: models\player\custom_player\toppiofficial\genshin\hutao.mdl  
+ex: `models\player\custom_player\toppiofficial\genshin\hutao.mdl`  
 4. Use it as <ReplaceWith>  
-ex: mirv_models replace byWcName add "models/player/custom_player/legacy/tm_phoenix\*.mdl" "models\player\custom_player\toppiofficial\genshin\hutao.mdl"  
+ex: `mirv_models replace byWcName add "models/player/custom_player/legacy/tm_phoenix\*.mdl" "models\player\custom_player\toppiofficial\genshin\hutao.mdl"`  
 This command replaces all phoenix terrorist models with the hutao model  
 5. Rejoin the demo, enjoy!  
 
