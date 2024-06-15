@@ -37,7 +37,6 @@ This command replaces all phoenix terrorist models with the hutao model
 
 
 
-
 # Player model list (Images by [Adenex](https://www.youtube.com/@AdenexVFX)) 
 
 ## Counter-Terrorists
@@ -45,22 +44,85 @@ This command replaces all phoenix terrorist models with the hutao model
 ![CT](https://github.com/eirisocherry/csgo-editing/assets/115040224/81c502c7-3fea-4e64-81c8-18239fca46a2)  
 
 ### Diver
+```
+"models/player/custom_player/legacy/ctm_diver\*.mdl"  
+"models/player/custom_player/legacy/ctm_diver_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_diver_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_diver_variantC.mdl"  
+...
+```
 
 ### FBI
+```
+"models/player/custom_player/legacy/ctm_fbi\*.mdl"  
+"models/player/custom_player/legacy/ctm_fbi_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_fbi_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_fbi_variantC.mdl"  
+...
+```
 
 ### Gendarmerie
+```
+"models/player/custom_player/legacy/ctm_gendarmerie\*.mdl"  
+"models/player/custom_player/legacy/ctm_gendarmerie_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_gendarmerie_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_gendarmerie_variantC.mdl"  
+...
+```
 
 ### GIGN
+```
+"models/player/custom_player/legacy/ctm_gign\*.mdl"  
+"models/player/custom_player/legacy/ctm_gign_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_gign_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_gign_variantC.mdl"  
+...
+```
 
 ### GSG9
+```
+"models/player/custom_player/legacy/ctm_gsg9\*.mdl"  
+"models/player/custom_player/legacy/ctm_gsg9_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_gsg9_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_gsg9_variantC.mdl"  
+...
+```
 
 ### IDF
+```
+"models/player/custom_player/legacy/ctm_idf\*.mdl"  
+"models/player/custom_player/legacy/ctm_idf_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_idf_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_idf_variantC.mdl"  
+...
+```
 
 ### SAS
+```
+"models/player/custom_player/legacy/ctm_sas\*.mdl"  
+"models/player/custom_player/legacy/ctm_sas_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_sas_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_sas_variantC.mdl"  
+...
+```
 
 ### ST6
+```
+"models/player/custom_player/legacy/ctm_st6\*.mdl"  
+"models/player/custom_player/legacy/ctm_st6_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_st6_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_st6_variantC.mdl"  
+...
+```
 
 ### SWAT
+```
+"models/player/custom_player/legacy/ctm_swat\*.mdl"  
+"models/player/custom_player/legacy/ctm_swat_variantA.mdl"  
+"models/player/custom_player/legacy/ctm_swat_variantB.mdl"  
+"models/player/custom_player/legacy/ctm_swat_variantC.mdl"  
+...
+```
 
 ## Terrorists
 
