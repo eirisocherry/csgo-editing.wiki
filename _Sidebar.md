@@ -10,6 +10,8 @@
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 * [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
 * [Sound list](https://github.com/eirisocherry/csgo-editing/wiki/Sound-list)  
+* [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
+* [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
 * [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)  
 #
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
