@@ -27,7 +27,8 @@ http://gamer-lab.com/eng/source/Player_models/CSGO/Server-Side_Players
 3. Copy the path to this .mdl starting with "models\player\custom_player\..."  
 ex: `models\player\custom_player\toppiofficial\genshin\hutao.mdl`  
 4. Use it as <ReplaceWith>  
-ex: `mirv_models replace byWcName add "models/player/custom_player/legacy/tm_leet_variantE.mdl" "models\player\custom_player\toppiofficial\genshin\hutao.mdl"`  
+ex:  
+`mirv_models replace byWcName add "models/player/custom_player/legacy/tm_leet_variantE.mdl" "models\player\custom_player\toppiofficial\genshin\hutao.mdl"`  
 This command replaces leet terrorist (variantE) with the hutao model  
 5. Rejoin the demo, enjoy!  
 
