@@ -34,6 +34,7 @@ This command replaces all phoenix terrorist models with the hutao model
 > [!WARNING]  
 > 1. You can't replace a viewmodel with the command, but you can do it with MIGI.    
 > 2. After replacing player models, your viewmodel will most likely disappear, so make sure to record the POV before doing any replacements.  
+> 3. If you want to replace the model again, make sure to reset the replacements first `mirv_models replace byWcName clear`.  
 
 # Player model list (Images by [Adenex](https://www.youtube.com/@AdenexVFX)) 
 
