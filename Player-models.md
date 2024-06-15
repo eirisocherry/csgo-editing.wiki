@@ -21,10 +21,10 @@ The wildcard `\*` means that all models whose paths start with the specified pat
 https://gamebanana.com/mods/cats/7395  
 http://gamer-lab.com/eng/source/Player_models/CSGO/Server-Side_Players  
  
-### How to replace the models with the custom ones?  
-1. Extract custom player's 'models' and 'materials' to the .../csgo  
+### How to replace a player model with a custom one?  
+1. Extract custom player's 'models' and 'materials' to the "...\csgo"  
 2. Go to the 'models' folder and find .mdl file  
-3. Copy the path to this .mdl starting with models/player/custom_player...  
+3. Copy the path to this .mdl starting with "models\player\custom_player\..."  
 ex: `models\player\custom_player\toppiofficial\genshin\hutao.mdl`  
 4. Use it as <ReplaceWith>  
 ex: `mirv_models replace byWcName add "models/player/custom_player/legacy/tm_phoenix\*.mdl" "models\player\custom_player\toppiofficial\genshin\hutao.mdl"`  
