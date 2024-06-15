@@ -7,5 +7,6 @@
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting-using-depth-map)
 * [How to fix laggy clips?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-fix-laggy-clips%3F)  
 * [Random](https://github.com/eirisocherry/csgo-editing/wiki/Random)  
+---
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
