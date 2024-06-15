@@ -36,8 +36,13 @@ nSkinz: https://github.com/advancedfx/nSkinz/releases
 Names of all skins, knives, gloves etc: https://wiki.cs.money/  
 Player model list: https://github.com/eirisocherry/csgo-editing/wiki/Player-models  
 
-### High precision 24bit depth
+### High precision 24bit EXR depth
 ProEXR plugin: https://www.fnord.com/  
+1. Move 'Cryptomatte.aex', 'EXtractoR.aex', 'IDentifier.aex' with replacement to:  
+`C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Plug-ins\Effects`  
+2. Move 'OpenEXR.aex' with replacement to:  
+`C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Plug-ins\Format`  
+
 
 ### SFX
 RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
