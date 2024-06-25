@@ -72,10 +72,10 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-i
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/661933d1-26cd-441c-ad5f-a6e93c43d9ff)  
 2. Add a null (empty "plain axes")  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/8ce653a7-403d-472b-8100-02437c2f4277)  
-3. Select the map  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/0a469927-64e3-4301-96cd-e6e7ca582a71)  
-3.1. Holding CTRL select the empty (the latest selected object will be the parent for all previous selections)  
+3. Select the map  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/3f79d0dd-8cea-418e-acbd-a087c64fb4b1)  
+3.1. Holding CTRL select the empty (the latest selected object will be the parent for all previous selections)  
 3.2. Make sure you selected everything correctly, press `CTRL + P` and make the empty a parent for the map  
 ![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/17d858b5-9dad-4348-9419-014562bfe5ec)
 4. Select the empty and rotate it by 90 degrees    
