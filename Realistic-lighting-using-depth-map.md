@@ -7,9 +7,11 @@ UtVideo codec (allows you to import ut codec .avi to editing software): https://
 > [!IMPORTANT]
 > Don't check `black is near` if near color on your depth map is white.
 #
-### Realistic lighting (thanks Vanity for sharing the plugin: https://www.youtube.com/@VanityFlares)  
+### Realistic lighting
 Simplelight plugin: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view?usp=share_link  
 Fad's discord (plugin creator): `fadaaszhi`
+
+Big thanks to [Vanity](https://www.youtube.com/@VanityFlares) for sharing the plugin!  
 
 ### Expression
 ```
