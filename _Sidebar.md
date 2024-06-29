@@ -5,6 +5,7 @@
 * [My favorite MIGI addons for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/My-favorite-MIGI-addons-for-CSGO)
 * [Perfect 3d tracking](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects)
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting-using-depth-map)
+* [Relighting](https://github.com/eirisocherry/csgo-editing/wiki/Relighting)
 * [How to fix laggy clips?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-fix-laggy-clips%3F)  
 #
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
