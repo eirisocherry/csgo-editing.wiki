@@ -46,7 +46,7 @@ ProEXR plugin: https://www.fnord.com/
 
 ### SFX
 RU: https://www.youtube.com/watch?v=3tlNbpHBch4  
-EN: https://www.youtube.com/watch?v=m76P_BXv4yw  
+EN: https://www.youtube.com/watch?v=sZ1bdfBcKwM  
 
 ### Misc
 Skyboxes: https://drive.google.com/file/d/16DOz_j0gGFRMenAAuec-YSrXPOvHzn7z/view?usp=share_link
