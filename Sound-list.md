@@ -32,7 +32,7 @@ play common\warning
 
 
 
-//all sounds (they also can be found here http://paste.dy.fi/isy/plain)
+//all csgo sounds
 play error
 play ambient\fallscream
 play ambient\opera
