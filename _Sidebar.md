@@ -12,7 +12,7 @@
 * [Configs information](https://github.com/eirisocherry/csgo-editing/wiki/Configs-description)  
 * [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
-* [Sound list](https://github.com/eirisocherry/csgo-editing/wiki/Sound-list)  
+* [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
 #
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
