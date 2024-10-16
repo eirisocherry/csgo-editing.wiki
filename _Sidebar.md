@@ -1,5 +1,5 @@
 # Tutorials
-* [How to download CSGO, launch MIGI and find CSGO workshop after CS2 release?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-download-CSGO,-launch-MIGI-and-find-CSGO-workshop-after-CS2-release%3F)
+* [How to launch CSGO and MIGI after CS2 release](https://github.com/eirisocherry/csgo-editing/wiki/How-to-launch-CSGO-and-MIGI-after-CS2-release)
 * [How to make CSGO edit](https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit)
 * [How to record fake demo in CSGO](https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-fake-demo-in-CSGO)
 * [My favorite MIGI addons for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/My-favorite-MIGI-addons-for-CSGO)
