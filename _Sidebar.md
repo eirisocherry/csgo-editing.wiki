@@ -1,4 +1,4 @@
-# [Tutorials](https://github.com/eirisocherry/csgo-editing/wiki)
+# Tutorials
 * [How to download CSGO, launch MIGI and find CSGO workshop after CS2 release?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-download-CSGO,-launch-MIGI-and-find-CSGO-workshop-after-CS2-release%3F)
 * [How to make CSGO edit](https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit)
 * [How to record fake demo in CSGO](https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-fake-demo-in-CSGO)
@@ -6,13 +6,13 @@
 * [Perfect 3d tracking](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects)
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting-using-depth-map)
 * [Relighting](https://github.com/eirisocherry/csgo-editing/wiki/Relighting)
-#
+# Misc
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 * [Configs information](https://github.com/eirisocherry/csgo-editing/wiki/Configs-description)  
 * [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
 * [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
-#
+# 3D
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
