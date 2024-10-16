@@ -11,7 +11,7 @@ My own demos: https://t.me/works_by_rikki
 MN Demos: https://www.youtube.com/c/MNDemos  
 Typical Apple: https://www.youtube.com/c/TypicalApple1  
 
-### HLAE (advanced editing tool)
+### HLAE (editing tool)
 Download HLAE: https://github.com/advancedfx/advancedfx/releases  
 Official HLAE site: https://www.advancedfx.org/  
 HLAE wiki: https://github.com/advancedfx/advancedfx/wiki  
