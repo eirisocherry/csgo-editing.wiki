@@ -1,6 +1,6 @@
 # [Tutorials](https://github.com/eirisocherry/csgo-editing/wiki)
 * [How to download CSGO, launch MIGI and find CSGO workshop after CS2 release?](https://github.com/eirisocherry/csgo-editing/wiki/How-to-download-CSGO,-launch-MIGI-and-find-CSGO-workshop-after-CS2-release%3F)
-* [How to make CSGO edit](https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F)
+* [How to make CSGO edit](https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit)
 * [How to record fake demo in CSGO](https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-fake-demo-in-CSGO)
 * [My favorite MIGI addons for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/My-favorite-MIGI-addons-for-CSGO)
 * [Perfect 3d tracking](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects)
