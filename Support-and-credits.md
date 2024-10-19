@@ -5,7 +5,6 @@ Don't worry, all your questions will be answered, just don't expect any bug fixe
 
 HLAE official wiki: https://github.com/advancedfx/advancedfx/wiki/AfxHookSource  
 HLAE changelog: https://github.com/advancedfx/advancedfx/releases  
-HLAE feature request/issue report: https://github.com/advancedfx/advancedfx/issues  
 HLAE support discord server: https://discord.com/invite/NGp8qhN  
 
 **[My configs]**  
