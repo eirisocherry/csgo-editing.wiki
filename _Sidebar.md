@@ -20,4 +20,4 @@
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
 
 # Help
-[Support and credits](https://github.com/eirisocherry/csgo-editing/wiki/Support-and-credits)
+* [Support and credits](https://github.com/eirisocherry/csgo-editing/wiki/Support-and-credits)
