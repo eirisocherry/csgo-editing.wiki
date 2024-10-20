@@ -22,7 +22,7 @@ EFX Z Depth Tools: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5
 <pre>
 
 Record some cinematics with camera layer enabled and import it to after effects:  
-https://github.com/eirisocherry/csgo-editing/wiki/How-to-record-CSGO%3F  
+https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit  
 https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3d-tracking-for-CSGO-in-After-Effects  
 </pre>
 <br>
