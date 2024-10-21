@@ -15,9 +15,10 @@
 * [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
 
-# 3D
+# 3D & Compositing
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
+* [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
 
 # Help
 * [Support and credits](https://github.com/eirisocherry/csgo-editing/wiki/Support-and-credits)
