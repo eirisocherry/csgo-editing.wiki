@@ -22,5 +22,7 @@ For good quality on youtube, render in 4k resolution and 48-60 fps via `prores 4
 If you want the best quality on youtube, then render in 8k resolution and 48-60 fps via `prores 4444 xq` codec  
 
 ### Force AV1 (best youtube codec)
+- Youtube uses AV1 codec only for 8k videos or popular full hd videos  
+
 YouTube playback settings: https://www.youtube.com/account_playback  
 ![image](https://github.com/user-attachments/assets/a32ce426-a219-4234-8bd6-183993a4e295)  
