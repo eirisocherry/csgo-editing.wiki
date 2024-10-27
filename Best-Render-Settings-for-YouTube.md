@@ -1,6 +1,8 @@
 ### Clips recording
 Ut Video (.avi): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
 Dxtory: [buy](https://exkode.com/dxtory-features-en.html)  
+Avifrate: https://github.com/bLightZP/AVI-frame-rate-changer  
+Influx (allows you to import 1k+ fps avi files into after effects): [buy](https://www.autokroma.com/Influx/)  
 
 ### After Effects
 - 32-bit project is the best  
