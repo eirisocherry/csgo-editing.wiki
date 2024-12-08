@@ -11,10 +11,10 @@
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 
 # Compositing
-* [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
 * [Perfect 3D tracking for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3D-tracking-for-CSGO)  
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting)  
 * [Relighting](https://github.com/eirisocherry/csgo-editing/wiki/Relighting)  
+* [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
 
 # 3D
 * [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
