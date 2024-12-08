@@ -23,7 +23,7 @@ HLAE launch options: `-insecure -console -game migi/csgo +exec _core`
 <br>
 
 All addons in one archive: https://drive.google.com/file/d/12JlO0xRkFwJGbpPRG3nPiiKrfKZ9jE6g/view?usp=sharing  
-> I modified some of them a bit  
+> Also contains `Better particles (no smoke)` and `Old player models + white sas` addons  
 
 <br>
 </details>
@@ -35,12 +35,10 @@ All addons in one archive: https://drive.google.com/file/d/12JlO0xRkFwJGbpPRG3nP
 
 ### Particles
 Better particles: https://gamebanana.com/mods/421226  
-Better particles (no smoke): modified version of the addon above (you can find it in my archive)
 
 ### Player models
 HD player models: https://gamebanana.com/mods/171513  
 Old player models and gloves: https://gamebanana.com/mods/171490  
-Old player models + white sas: modified version of the addon above (you can find it in my archive)
 > You can't use all player model addons at once. Pick only one.  
 
 ### Weapons
@@ -64,14 +62,9 @@ Throwable C4 (he grenade replacement): https://gamer-lab.com/eng/mdl_source/THRO
 <summary> Fake demo </summary>
 <br>
 
-### Sourcemod (bot navigation, skin changer and more)
-Watch my fake demo tutorial: https://youtu.be/gs2vUx8G0-U  
-Flandre anime model: https://gamebanana.com/mods/171978
+### Sourcemod (bot navigation, skin changer and more)  
+Fake demo tutorial: https://youtu.be/gs2vUx8G0-U  
+Flandre anime model: https://gamebanana.com/mods/171978  
 
 <br>
 </details>
-
-
-
-
-
