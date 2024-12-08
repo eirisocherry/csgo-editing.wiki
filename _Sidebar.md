@@ -5,12 +5,12 @@
 * [My favorite MIGI addons for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/My-favorite-MIGI-addons-for-CSGO)
 
 # Misc
-* [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 * [Configs information](https://github.com/eirisocherry/csgo-editing/wiki/Configs-description)  
-* [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
-* [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
+* [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
 * [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
+* [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
+* [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 
 # 3D & Compositing
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
