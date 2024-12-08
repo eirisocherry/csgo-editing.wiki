@@ -13,7 +13,7 @@
 # Compositing
 * [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
 * [Perfect 3D tracking for CSGO](https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3D-tracking-for-CSGO)  
-* [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting-using-depth-map)  
+* [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting)  
 * [Relighting](https://github.com/eirisocherry/csgo-editing/wiki/Relighting)  
 
 # 3D
