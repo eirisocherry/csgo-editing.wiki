@@ -1,3 +1,7 @@
+<details>
+<summary> Scripting </summary>
+<br>
+
 My CS2 scripting guide: https://github.com/eirisocherry/cs2-editing/wiki/Scripting-guide  
 > CSGO scripting is the same but with some differences:  
 > 1) CSGO configs path: `Counter-Strike Global Offensive\csgo\cfg`  
@@ -5,6 +9,9 @@ My CS2 scripting guide: https://github.com/eirisocherry/cs2-editing/wiki/Scripti
 > 3) CSGO doesn't have `r_dof` commands, while CS2 doesn't have `net_graph`, properly working `developer` and some others  
 
 Helpful detailed CSGO scripting guide for those who don't understand mine: https://steamcommunity.com/sharedfiles/filedetails/?id=314801693  
+
+<br>
+</details>
 
 
 <details>
@@ -79,7 +86,7 @@ Take Jpeg Screenshot		jpeg			F5
 
 
 <details>
-<summary> HLAE streams guide </summary>
+<summary> HLAE streams </summary>
 <br>
 
 
