@@ -17,8 +17,6 @@ Ut Video Codec Suite (allows you to import Ut Video .avi to editing software): h
 <summary> Simplelight </summary>
 <br>
 
-> Don't check `black is near` if near color on your depth map is white  
-
 Simplelight: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view?usp=share_link  
 Creator of the plugin: `fadaaszhi` (discord)  
 Big thanks to [Vanity](https://www.youtube.com/@VanityFlares) for sharing the plugin!  
