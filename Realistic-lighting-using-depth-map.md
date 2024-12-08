@@ -1,28 +1,56 @@
 # Video tutorial: https://youtu.be/Bs0apgEHuUU
-> [!NOTE]
-> How to record CSGO: https://www.youtube.com/watch?v=nyrF_EJuEvU  
-Perfect tracking using HLAE: https://www.youtube.com/watch?v=78Y_Y-i5h2c  
-UtVideo codec (allows you to import ut codec .avi to editing software): https://www.videohelp.com/software/Ut-Video-Codec-Suite
 
-> [!IMPORTANT]
-> Don't check `black is near` if near color on your depth map is white.
-#
-### Realistic lighting
-Simplelight plugin: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view?usp=share_link  
-Fad's discord (plugin creator): `fadaaszhi`
+<details>
+<summary> Before you start </summary>
+<br>
 
+How to make CSGO edit: https://www.youtube.com/watch?v=nyrF_EJuEvU  
+Perfect 3d tracking for CSGO: https://www.youtube.com/watch?v=78Y_Y-i5h2c  
+Ut Video Codec Suite (allows you to import Ut Video .avi to editing software): https://www.videohelp.com/software/Ut-Video-Codec-Suite  
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Simplelight </summary>
+<br>
+
+> Don't check `black is near` if near color on your depth map is white  
+
+Simplelight: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view?usp=share_link  
+Creator of the plugin: `fadaaszhi` (discord)  
 Big thanks to [Vanity](https://www.youtube.com/@VanityFlares) for sharing the plugin!  
 
-### Expression
+Expression:  
 ```
 lightLayer =
 thisComp.activeCamera.fromWorld(lightLayer.transform.position)
 ```
 
-### Depth scans
+<br>
+</details>
+
+
+
+<details>
+<summary> Depth scan </summary>
+<br>
+
 EFX Z Depth Tools: https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
 
-#
-### Free "Illusory Wishes" project (Install UtVideo codec first)  
-Project: https://t.me/works_by_rikki/22  
+<br>
+</details>
+
+
+
+<details>
+<summary> Free "Illusory Wishes" project </summary>
+<br>
+
 Preview: https://www.youtube.com/watch?v=OF8pQQV_YBg  
+Project: https://t.me/works_by_rikki/22  
+
+<br>
+</details>
