@@ -1,5 +1,5 @@
 # Video tutorial: https://youtu.be/78Y_Y-i5h2c
-Config (these commands are already written in my configs): https://drive.google.com/file/d/1Os9QVkT8de6uBQrvg1fWIYwPuGHf53Aa/view?usp=sharing  
+Camera commands for people who don't use my configs: https://drive.google.com/file/d/1Os9QVkT8de6uBQrvg1fWIYwPuGHf53Aa/view?usp=sharing  
 Script: https://github.com/xNWP/HLAE-CamIO-To-AE/releases/latest  
 
 > [!WARNING]
