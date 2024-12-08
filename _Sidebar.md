@@ -7,8 +7,6 @@
 # Misc
 * [Configs information](https://github.com/eirisocherry/csgo-editing/wiki/Configs-description)  
 * [Scripting guide](https://github.com/eirisocherry/csgo-editing/wiki/Scripting-guide)  
-* [List of actions for binds](https://github.com/eirisocherry/csgo-editing/wiki/List-of-actions-for-binds)  
-* [Streams guide](https://github.com/eirisocherry/csgo-editing/wiki/Streams-guide)  
 * [CSGO sounds](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-sounds)  
 * [Player model replacement](https://github.com/eirisocherry/csgo-editing/wiki/Player-models)  
 
