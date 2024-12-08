@@ -13,7 +13,7 @@ Blender 3.2 (3d software): https://download.blender.org/release/Blender3.2/blend
 Plumber 1.0 (csgo map importer): https://github.com/lasa01/Plumber/releases/tag/v1.0.0  
 After Effects 2019  
 After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
-EFX Z Depth Tools: https://drive.google.com/file/d/1Io_iAaDzJjf464NgjyCCYAO_bGz5Q8B1/view
+EFX Z Depth Tools: https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
 
 
 ## Step by step  
