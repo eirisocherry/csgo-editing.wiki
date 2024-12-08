@@ -1,4 +1,5 @@
-# Video tutorial: https://youtu.be/Bs0apgEHuUU
+# ~~Video tutorial: https://youtu.be/Bs0apgEHuUU~~
+# This tutorial is outdated! Watch a new one: https://www.youtube.com/watch?v=W4bK-22gUEk  
 
 <details>
 <summary> Before you start </summary>
