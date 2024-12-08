@@ -138,23 +138,3 @@ ProEXR: https://www.fnord.com/
 </pre>
 <br>
 </details>
-
-
-
-<details>
-<summary> 3d point triangulator </summary>
-<pre>
- 
-</pre>
-<br>
-</details>
-
-
-
-<details>
-<summary> After Effects Camera Time Remapping </summary>
-<pre>
- 
-</pre>
-<br>
-</details>
