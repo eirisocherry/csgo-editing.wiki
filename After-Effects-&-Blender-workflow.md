@@ -8,6 +8,7 @@ Why would you do that? What's the point of importing hlae camera to blender?
 ## Tutorial 
 <details>
 <summary> Getting started </summary>
+<br>
 
 1. Record some CSGO cinematics with a z-depth layer:  
 https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit  
@@ -48,6 +49,7 @@ Extract a CSGO map (ex: de_mirage.bsp) via BSPSource, all you need is .vmf file 
 
 <details>
 <summary> >>> Rotating the map by 90 degrees, so imported after effects camera faces the right direction </summary>
+<br>
 <pre>
 
 1. Move 3d cursor to the center of the world, so new objects spawn here  
@@ -76,6 +78,7 @@ Be patient! The process may take a long time!
 
 <details>
 <summary> AE camera to Blender </summary>
+<br>
 <pre>
 
 After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
@@ -98,6 +101,16 @@ After Effects to Blender export script: https://github.com/adroitwhiz/after-effe
 
 
 <details>
+<summary> >>> Emission </summary>
+<br>
+<pre>
+
+</pre>
+<br>
+</details>
+
+
+<details>
 <summary> >>> Cryptomatte </summary>
 <br>
 <pre>
@@ -107,46 +120,6 @@ ProEXR (ae plugin that allows you to work with .exr): https://www.fnord.com/
 `C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Plug-ins\Effects`  
 2. Move 'OpenEXR.aex' with replacement to:  
 `C:\Program Files\Adobe\Adobe After Effects CC <version>\Support Files\Plug-ins\Format`  
-
-</pre>
-<br>
-</details>
-
-
-
-<details>
-<summary> >>> Backlot </summary>
-<pre>
-
-If you want to add a backlot to the camera:  
-![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/77776327-2c51-4424-bb6f-d1f093956333)  
-If you want to see the original colors of the video in a viewport:  
-![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/b564ce21-6ad2-4771-8e57-b985da3cd5f3)  
-</pre>
-<br>
-</details>
-
-<details>
-<summary> >>> Z-depth combine </summary>
-<br>
-<pre>
-
-Blender z-depth + CSGO z-depth  
-![yep](https://github.com/user-attachments/assets/26d4bbd0-3904-4b58-8577-14f5aebec201)  
-
-EFX Z Depth Tools (After Effects plugin): https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
-
-</pre>
-<br>
-</details>
-
-
-<details>
-<summary> >>> Misc </summary>
-<pre>
-
-On EEVEE renderer transparent textures appear on z-depth pass incorrectly, to fix this, you need to adjust these two options: 
-![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/296bc8ec-ffdd-4566-aa6a-1532165ceb59)
 
 </pre>
 <br>
@@ -163,6 +136,14 @@ On EEVEE renderer transparent textures appear on z-depth pass incorrectly, to fi
 <br>
 <pre>
 
+### Super fast renderer settings
+Best choise if you only wanna render emission + cryptomatte passes  
+
+Renderer: evee
+Samples: 16
+Shadows: disabled
+Raytracing: disabled
+
 ### Render settings
 Output folder: any
 File format: OpenEXR MultiLayer
@@ -172,6 +153,55 @@ Codec: ZIP (lossless)  // if you wanna compress the size you can choose DWAA (lo
 
 ### Render
 ![image](https://github.com/user-attachments/assets/c8e83a8d-d130-4eab-bfdb-73ce0ee69e6e)  
+
+
+<br>
+</details>
+
+
+
+<details>
+<summary> Work in progress... </summary>
+<br>
+
+<details>
+<summary> >>> Misc </summary>
+<pre>
+
+On EEVEE renderer transparent textures appear on z-depth pass incorrectly, to fix this, you need to adjust these two options: 
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/296bc8ec-ffdd-4566-aa6a-1532165ceb59)
+
+</pre>
+<br>
+</details>
+
+
+<details>
+<summary> >>> Backlot </summary>
+<pre>
+
+If you want to add a backlot to the camera:  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/77776327-2c51-4424-bb6f-d1f093956333)  
+If you want to see the original colors of the video in a viewport:  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/b564ce21-6ad2-4771-8e57-b985da3cd5f3)  
+</pre>
+<br>
+</details>
+
+
+<details>
+<summary> >>> Z-depth combine </summary>
+<br>
+<pre>
+
+Blender z-depth + CSGO z-depth  
+![yep](https://github.com/user-attachments/assets/26d4bbd0-3904-4b58-8577-14f5aebec201)  
+
+EFX Z Depth Tools (After Effects plugin): https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
+
+</pre>
+<br>
+</details>
 
 
 <br>
