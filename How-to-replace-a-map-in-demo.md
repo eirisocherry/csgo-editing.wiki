@@ -1,3 +1,5 @@
+# Video tutorial: https://www.youtube.com/watch?v=cP72yAIsrEY
+
 ### First method: HLAE streams and compositing
 1. Record a clip on the original map (`2viewmodelALPHA; 3particlesALPHA; 4playersALPHA; camera` streams should be enabled)  
 2. Open your take folder and  copy paste `cam_main.cam` file to the game folder `...\Counter-Strike Global Offensive`  
