@@ -5,9 +5,6 @@ Why would you do that? What's the point of importing hlae camera to blender?
 - Cryptomatte pass (with this pass in after effects you can mask any object in 1 click)  
 - You can properly compose a 3d scene into your 2d footage  
 
-EFX Z Depth Tools: https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
-
-
 ## Tutorial 
 <details>
 <summary> Getting started </summary>
@@ -137,7 +134,7 @@ If you want to see the original colors of the video in a viewport:
 Blender z-depth + CSGO z-depth  
 ![yep](https://github.com/user-attachments/assets/26d4bbd0-3904-4b58-8577-14f5aebec201)  
 
-EFX Z Depth Tools (After Effects plugin)  
+EFX Z Depth Tools (After Effects plugin): https://drive.google.com/file/d/1s9RA8GCvXfkevTXd6VQoXw7LzJasvyyS/view?usp=sharing  
 
 </pre>
 <br>
