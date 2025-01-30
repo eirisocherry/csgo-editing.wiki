@@ -18,7 +18,7 @@
 
 # 3D
 * [After Effects & Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-&-Blender-workflow)  
-* [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
+* [CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/CSGO-map-to-Element-3D)  
 
 # Help
 * [Support and credits](https://github.com/eirisocherry/csgo-editing/wiki/Support-and-credits)
