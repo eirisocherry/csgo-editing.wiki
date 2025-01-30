@@ -94,7 +94,7 @@ Apply white `fill` effect to the sprite comp, then add `levels` and adjust alpha
 3. Particle > Blend Mode: [Lighten]  
 Add black `Solid Composite` effect to the particular layer, so there is no transparency, only black and white depth  
 4. Mask the particles with a game z-depth (view "Perfect mask with z-depth" category)  
-Then set `Far Vanish` to the game z-depth farthest point
+Then set `Far Vanish` to the game z-depth farthest point  
 Far Start Fade: 0  
 Near Start Fade: 1  
 Near Vanish: 0  
