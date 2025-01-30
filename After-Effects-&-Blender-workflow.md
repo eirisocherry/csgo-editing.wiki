@@ -24,6 +24,25 @@ https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3D-tracking-for-CSGO
 
 
 <details>
+<summary> AE camera to Blender </summary>
+<br>
+<pre>
+
+After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
+
+1. Export after effects camera via after-effects-to-blender-export script  
+![Screenshot_1](https://github.com/eirisocherry/csgo-editing/assets/115040224/468f2b60-78a7-4c92-8c47-0209f18a866e)  
+![Screenshot_2](https://github.com/eirisocherry/csgo-editing/assets/115040224/0e6feee6-5954-4ada-8134-92971b0591ea)  
+2. Import exported camera to blender via after-effects-to-blender-export addon  
+![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/15a35db4-1860-4dd9-8c4c-d9b863fd62d9)  
+![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/042c55ba-3b6a-4a38-9171-74946a258204)  
+</pre>
+<br>
+</details>
+
+
+
+<details>
 <summary> CSGO map to Blender </summary>
 <br>
 
@@ -72,25 +91,6 @@ Be patient! The process may take a long time!
 </details>
 
 
-<br>
-</details>
-
-
-
-<details>
-<summary> AE camera to Blender </summary>
-<br>
-<pre>
-
-After Effects to Blender export script: https://github.com/adroitwhiz/after-effects-to-blender-export  
-
-1. Export after effects camera via after-effects-to-blender-export script  
-![Screenshot_1](https://github.com/eirisocherry/csgo-editing/assets/115040224/468f2b60-78a7-4c92-8c47-0209f18a866e)  
-![Screenshot_2](https://github.com/eirisocherry/csgo-editing/assets/115040224/0e6feee6-5954-4ada-8134-92971b0591ea)  
-2. Import exported camera to blender via after-effects-to-blender-export addon  
-![Screenshot_3](https://github.com/eirisocherry/csgo-editing/assets/115040224/15a35db4-1860-4dd9-8c4c-d9b863fd62d9)  
-![Screenshot_4](https://github.com/eirisocherry/csgo-editing/assets/115040224/042c55ba-3b6a-4a38-9171-74946a258204)  
-</pre>
 <br>
 </details>
 
