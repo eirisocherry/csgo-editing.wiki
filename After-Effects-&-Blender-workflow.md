@@ -202,3 +202,53 @@ EFX Z Depth Tools (After Effects plugin): https://drive.google.com/file/d/1s9RA8
 
 <br>
 </details>
+
+
+
+<details>
+<summary>  CSGO map to Element 3D </summary>
+<br>
+
+# Video tutorial: https://www.youtube.com/watch?v=BqCBHPktTWU
+
+### After Effects plugin
+Element 3d  plugin): https://www.videocopilot.net/products/element2/  
+
+### Settings
+Plumber scale `0.01`  
+OBJ scale `501.78`  
+Element 3d orientation `y 180->270`  
+Element 3d alignment `from model`  
+Element 3d group position:  
+```
+x = thisComp.layer("HLAE CamIO Camera").transform.position[0]*effect("Slider Control")("Slider");
+y = thisComp.layer("HLAE CamIO Camera").transform.position[1]*effect("Slider Control")("Slider");
+[x, y];
+```
+```
+z = thisComp.layer("HLAE CamIO Camera").transform.position[2]*effect("Slider Control")("Slider");
+z;
+```
+Slider control value `-11.545`  
+
+## Step by step  
+1. Record a cinematic with camera layer enabled and import it to after effects  
+2. Extract a csgo map (ex: de_mirage.bsp) with BSPSource, all you need is .vmf file (mesh of the map)  
+3. Import a csgo map to blender via plumber addon with 0.01 scale  
+4. Export the map as .obj with `501.78` scale  
+![Screenshot_85](https://github.com/eirisocherry/csgo-editing/assets/115040224/64e4d8d0-be9a-413f-bc30-d6ecf36921c7)  
+![Screenshot_86](https://github.com/eirisocherry/csgo-editing/assets/115040224/46ea17bd-0f97-41a1-95be-97040f678d3b)  
+5. Import the .obj into element 3d  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/3a30d04e-219d-41a9-8787-7ec93f35ed06)  
+6. Rotate the map by 90 degrees `y 180->270` and set alignment (anchor point) `from model`  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/e10992db-ad5a-4b9c-bf91-8d1113b7571e)  
+7. Apply expressions and add slider control with `-11.545` value  
+Make sure you camera name is "HLAE CamIO Camera", otherwise expressions will not work.  
+![image](https://github.com/eirisocherry/csgo-editing/assets/115040224/18ac896c-ff2b-4902-a077-b0a7871da24d)  
+8. If the imported map doesn't perfectly fit the footage, try different slider control values from `-11.540` to `-11.550`  
+8.1. If the map is completely off, make sure you properly imported hlae camera:  
+Before importing the camera, composition's fps must be set to the original fps of a footage (ex: 300fps) and time remapping sholdn't be applied.  
+9. If you did everything correctly, you can enjoy your perfectly 3d tracked obj map.  
+
+<br>
+</details>
