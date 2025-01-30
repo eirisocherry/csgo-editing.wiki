@@ -1,11 +1,5 @@
 # Video tutorial: ...
 
-### Benefits  
-Why would you do that? What's the point of importing hlae camera to blender?  
-- Cryptomatte pass (with this pass in after effects you can mask any object in 1 click)  
-- You can properly compose a 3d scene into your 2d footage  
-
-## Tutorial 
 <details>
 <summary> Getting started </summary>
 <br>
@@ -114,6 +108,8 @@ After Effects to Blender export script: https://github.com/adroitwhiz/after-effe
 <summary> >>> Cryptomatte </summary>
 <br>
 <pre>
+
+With cryptomatte pass you can mask any objects in 1 click  
 
 ProEXR (ae plugin that allows you to work with .exr): https://www.fnord.com/  
 1. Move 'Cryptomatte.aex', 'EXtractoR.aex', 'IDentifier.aex' with replacement to:  
