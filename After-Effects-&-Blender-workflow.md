@@ -1,4 +1,9 @@
-# Video tutorial: ...
+# Video tutorials
+Perfect masks (blender: cryptomatte, emission passes): ...  
+Perfect masks (z-depth combine): ...  
+CSGO map to Element 3D: https://www.youtube.com/watch?v=BqCBHPktTWU  
+
+#
 
 <details>
 <summary> Getting started </summary>
@@ -8,8 +13,8 @@
 https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit  
 2. Learn how to make perfect 3d tracking in CSGO:  
 https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3D-tracking-for-CSGO  
-3. Relighting tutorial: https://www.youtube.com/watch?v=W4bK-22gUEk  
-4. Camera Time Remapping tutorial: https://www.youtube.com/watch?v=DuCIjltDq1I  
+3. [Optional] Relighting tutorial: https://www.youtube.com/watch?v=W4bK-22gUEk  
+4. [Optional] Camera Time Remapping tutorial: https://www.youtube.com/watch?v=DuCIjltDq1I  
 
 <br>
 </details>
@@ -208,8 +213,6 @@ EFX Z Depth Tools (After Effects plugin): https://drive.google.com/file/d/1s9RA8
 <details>
 <summary>  CSGO map to Element 3D </summary>
 <br>
-
-# Video tutorial: https://www.youtube.com/watch?v=BqCBHPktTWU
 
 ### After Effects plugin
 Element 3d  plugin): https://www.videocopilot.net/products/element2/  
