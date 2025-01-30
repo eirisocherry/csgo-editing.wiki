@@ -15,6 +15,7 @@
 * [Realistic lighting](https://github.com/eirisocherry/csgo-editing/wiki/Realistic-lighting)  
 * [Relighting](https://github.com/eirisocherry/csgo-editing/wiki/Relighting)  
 * [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
+* [Particular & DOF](https://github.com/eirisocherry/csgo-editing/wiki/Particular-&-DOF)  
 
 # 3D
 * [After Effects & Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-&-Blender-workflow)  
