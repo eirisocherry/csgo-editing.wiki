@@ -4,12 +4,14 @@ Perfect masks with z-depth: ...
 CSGO map to Element 3D: https://www.youtube.com/watch?v=BqCBHPktTWU  
 
 #
+I will show the After Effects & Blender workflow by using CSGO as an example  
+For other games process should be similar  
 
 <details>
 <summary> Getting started </summary>
 <br>
 
-1. Record some CSGO cinematics with a z-depth layer:  
+1. Record some CSGO cinematics with a z-depth and camera layer:  
 https://github.com/eirisocherry/csgo-editing/wiki/How-to-make-CSGO-edit  
 2. Learn how to make perfect 3d tracking in CSGO:  
 https://github.com/eirisocherry/csgo-editing/wiki/Perfect-3D-tracking-for-CSGO  
