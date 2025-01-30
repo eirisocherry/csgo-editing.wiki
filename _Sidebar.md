@@ -17,7 +17,7 @@
 * [How to replace a map in demo](https://github.com/eirisocherry/csgo-editing/wiki/How-to-replace-a-map-in-demo)  
 
 # 3D
-* [After Effects to Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-to-Blender-workflow)  
+* [After Effects & Blender workflow](https://github.com/eirisocherry/csgo-editing/wiki/After-Effects-&-Blender-workflow)  
 * [Importing CSGO map to Element 3D](https://github.com/eirisocherry/csgo-editing/wiki/Importing-csgo-map-to-element-3d)  
 
 # Help
