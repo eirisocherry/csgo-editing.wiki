@@ -24,6 +24,7 @@
 
 1. Install Sprite-O-Matic (AE script that splits sprite sheets): https://aescripts.com/sprite-o-matic/  
 Direct link: https://drive.google.com/file/d/1u77DEeKRT-obfFF7FNRRPKxp6NqiSx8d/view?usp=drive_link  
+2. [Optional] Sprite sheet viewer: https://jangafx.com/software/gametextureviewer  
 
 <br>
 </details>
