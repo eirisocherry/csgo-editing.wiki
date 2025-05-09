@@ -12,16 +12,11 @@ Watch 00:17-01:01: https://youtu.be/PtdO_I-fBRo
 
 
 <details>
-<summary> All files in one archive </summary>
+<summary> My configs </summary>
 <br>
 
-Since CS2 has been released, a lot of links may  
-1. be broken  
-2. have a different version of a product, that won't work with CSGO  
-3. don't have files you need  
-
-So, I recommend you to download the archive below, it has all the required files which work just perfectly with CSGO  
-All files you need in one archive (pass `12345`): https://drive.google.com/file/d/1nA4lEuFcA7smM1UyZdhSthHV3XDdhNfA/view?usp=sharing  
+Download: https://github.com/eirisocherry/csgo-editing/releases  
+Key codes for csgo binds: https://totalcsgo.com/binds/keys  
 
 <br>
 </details>
@@ -29,11 +24,16 @@ All files you need in one archive (pass `12345`): https://drive.google.com/file/
 
 
 <details>
-<summary> My configs </summary>
+<summary> Backup (in case you can't access the links) </summary>
 <br>
 
-Download: https://github.com/eirisocherry/csgo-editing/releases  
-Key codes for csgo binds: https://totalcsgo.com/binds/keys  
+Since CS2 has been released, a lot of links may  
+1. be broken  
+2. have a different version of a product, that won't work with CSGO  
+3. not have files you need  
+
+So, I recommend you to download the archive below  
+MIGI, main cores and needed plugins in one archive (pass: `12345`): https://drive.google.com/file/d/1nA4lEuFcA7smM1UyZdhSthHV3XDdhNfA/view?usp=sharing  
 
 <br>
 </details>
