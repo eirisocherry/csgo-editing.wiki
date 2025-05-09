@@ -9,7 +9,7 @@ A lot of CSGO maps: https://gamebanana.com/mods/cats/5413?_sSort=Generic_MostLik
 
 
 <details>
-<summary> How to install CSGO without CS2 </summary>
+<summary> How to install CSGO without CS2 (advanced users only, I haven't showed it in the tutorial) </summary>
 <br>
 
 **Last CS:GO version (not including demos) (31 August 2023) installation:**  
