@@ -22,6 +22,7 @@ cefpython3.zip: https://zoolsmith.github.io/MIGI3/0_Using_MIGI/2_Troubleshooting
 > You can't run CSGO with migi from migi.exe anymore! You must do it from steam.  
 > How to properly launch CSGO with MIGI (02:46-03:38): https://youtu.be/PtdO_I-fBRo  
 > Steam (csgo legacy) launch options: `-insecure -tickrate 128 -language english -console -game migi/csgo +exec _core`  
+>  
 > `-insecure` disables VAC (it's needed for some addons to work)  
 > `-tickrate 128` enables 128 tickrate  
 > `-language english` sets english language  
