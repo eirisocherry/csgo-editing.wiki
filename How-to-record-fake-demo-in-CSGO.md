@@ -74,7 +74,7 @@ Metamod: https://www.metamodsource.net/downloads.php?branch=stable
 
 ### Grant your account admin perms or plugins won't work:
 1. Get your steamID (just paste your steam url on this site and it will show your steamID): https://steamid.io/  
-2. Open "...Counter-Strike Global Offensive\migi\csgo\addons\sourcemod\configs\admin_simple.ini"  
+2. Open `Counter-Strike Global Offensive\migi\csgo\addons\sourcemod\configs\admin_simple.ini`  
 3. Scroll down and at the end add the line `"STEAM_0:0:162909995" "99:z"` but replace my steam id with yours  
 4. Don't forget to save changes  
 
